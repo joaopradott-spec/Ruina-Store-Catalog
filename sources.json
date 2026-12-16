@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "id": "homebrew",
+      "label": "Homebrew",
+      "category": "homebrew",
+      "path": "catalogs/homebrew.json",
+      "enabled": true,
+      "distribution_authorized": true
+    },
+    {
+      "id": "ps2",
+      "label": "PS2 Para PS4",
+      "category": "ps2",
+      "path": "catalogs/ps2.json",
+      "enabled": true,
+      "distribution_authorized": true
+    },
+    {
+      "id": "lemoveports",
+      "label": "Lemove's Ports",
+      "category": "lemoveports",
+      "path": "catalogs/lemoveports.json",
+      "enabled": true,
+      "distribution_authorized": true
+    },
+    {
+      "id": "emulators",
+      "label": "Emulators",
+      "category": "emulators",
+      "path": "catalogs/emulators.json",
+      "enabled": true,
+      "distribution_authorized": true
+    },
+    {
+      "id": "fanports",
+      "label": "Ports de Fãs",
+      "category": "fanports",
+      "path": "catalogs/fanports.json",
+      "enabled": true,
+      "distribution_authorized": true
+    },
+    {
+      "id": "games",
+      "label": "Jogos autorizados",
+      "category": "games",
+      "path": "catalogs/games.json",
+      "enabled": true,
+      "distribution_authorized": true
+    }
+  ]
+}
