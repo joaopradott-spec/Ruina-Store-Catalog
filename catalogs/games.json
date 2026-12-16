@@ -21739,5 +21739,5769 @@
         }
       ]
     }
-  }
+  },
+  "itens": [
+    {
+      "title_id": "STKR00001",
+      "titulo": "SuperTuxKart",
+      "plataforma": "PS4",
+      "versao": "0.11.0",
+      "regiao": "ALL",
+      "tamanho": 1161756672,
+      "downloads": [
+        {
+          "url": "https://github.com/shitastical/supertuxkart-ps4/releases/download/v0.11.0/SuperTuxKart-PS4-v0.11.0.pkg",
+          "distribution_authorized": true
+        }
+      ]
+    },
+    {
+      "title_id": "BGEN00041",
+      "titulo": "Freedoom: Phase 1",
+      "plataforma": "PS4",
+      "versao": "1.5",
+      "regiao": "ALL",
+      "tamanho": 40697856,
+      "downloads": [
+        {
+          "url": "https://store.brewology.com/dl/16509/IV0000-BGEN00041_00-FREEDOOM00000000.pkg",
+          "distribution_authorized": true
+        }
+      ]
+    },
+    {
+      "title_id": "BGEN00042",
+      "titulo": "Freedoom: Phase 2",
+      "plataforma": "PS4",
+      "versao": "1.5",
+      "regiao": "ALL",
+      "tamanho": 41418752,
+      "downloads": [
+        {
+          "url": "https://store.brewology.com/dl/16510/IV0000-BGEN00042_00-FREEDOOM00000000.pkg",
+          "distribution_authorized": true
+        }
+      ]
+    },
+    {
+      "title_id": "SKID02048",
+      "titulo": "2048",
+      "plataforma": "PS4",
+      "versao": "1.0",
+      "regiao": "ALL",
+      "tamanho": 35454976,
+      "downloads": [
+        {
+          "url": "https://store.brewology.com/dl/16495/IV0000-SKID02048_00-GAME204800000000.pkg",
+          "distribution_authorized": true
+        }
+      ]
+    },
+    {
+      "title_id": "LUNT00001",
+      "titulo": "MundoCraft (beta)",
+      "plataforma": "PS4",
+      "versao": "0.3.20-beta1",
+      "regiao": "ALL",
+      "tamanho": 106430464
+    },
+    {
+      "title_id": "YQII00001",
+      "titulo": "Quake II — demo (Yamagi)",
+      "plataforma": "PS4",
+      "versao": "8.70-r1",
+      "regiao": "ALL",
+      "tamanho": 532873216
+    },
+    {
+      "title_id": "RHZR00001",
+      "titulo": "Relic Hunters Zero",
+      "plataforma": "PS4",
+      "versao": "1.0",
+      "regiao": "ALL",
+      "tamanho": 71696384
+    },
+    {
+      "title_id": "DOOM00001",
+      "titulo": "PodexDOOM — Freedoom",
+      "plataforma": "PS4",
+      "versao": "1.0",
+      "regiao": "ALL",
+      "tamanho": 31457280
+    },
+    {
+      "title_id": "BREW00100",
+      "titulo": "Clone Hero para PS4",
+      "plataforma": "PS4",
+      "versao": "1.63",
+      "regiao": "ALL",
+      "tamanho": 7798784
+    },
+    {
+      "title_id": "AONI00001",
+      "titulo": "Ao Oni — port de PS4",
+      "plataforma": "PS4",
+      "versao": "1.0",
+      "regiao": "ALL",
+      "tamanho": 76480512
+    },
+    {
+      "title_id": "FALL20002",
+      "titulo": "Fallout 2 — Community Edition (port)",
+      "plataforma": "PS4",
+      "versao": "build-20",
+      "regiao": "ALL",
+      "tamanho": 8519680
+    },
+    {
+      "title_id": "DVLX00001",
+      "titulo": "DevilutionX — motor de Diablo",
+      "plataforma": "PS4",
+      "versao": "1.5.5",
+      "regiao": "ALL",
+      "tamanho": 14614528
+    },
+    {
+      "title_id": "PSYD00001",
+      "titulo": "PsyDoom — motor de Doom de PS1",
+      "plataforma": "PS4",
+      "versao": "0.02",
+      "regiao": "ALL",
+      "tamanho": 25034752
+    },
+    {
+      "title_id": "AVPS00001",
+      "titulo": "Aliens vs. Predator — motor para PS4",
+      "plataforma": "PS4",
+      "versao": "0.4.0",
+      "regiao": "ALL",
+      "tamanho": 28246016
+    },
+    {
+      "title_id": "QUAK03000",
+      "titulo": "ioquake3 — motor para PS4",
+      "plataforma": "PS4",
+      "versao": "1.8",
+      "regiao": "ALL",
+      "tamanho": 13762560
+    },
+    {
+      "title_id": "CUSA18723",
+      "titulo": "ELDEN RING",
+      "plataforma": "PS4",
+      "versao": "1.21",
+      "regiao": "Europe",
+      "tamanho": 44378685440
+    },
+    {
+      "title_id": "CUSA52342",
+      "titulo": "EA SPORTS FC 26",
+      "plataforma": "PS4",
+      "versao": "1.09",
+      "regiao": "USA",
+      "tamanho": 47611248640
+    },
+    {
+      "title_id": "CUSA26997",
+      "titulo": "eFootball · US · 1.31",
+      "plataforma": "PS4",
+      "versao": "1.31",
+      "regiao": "USA",
+      "tamanho": 48982196224
+    },
+    {
+      "title_id": "CUSA40325",
+      "titulo": "EA SPORTS FC 24",
+      "plataforma": "PS4",
+      "versao": "1.22",
+      "regiao": "Europe",
+      "tamanho": 47653060608
+    },
+    {
+      "title_id": "CUSA14204",
+      "titulo": "EA SPORTS UFC 4",
+      "plataforma": "PS4",
+      "versao": "28.00",
+      "regiao": "USA",
+      "tamanho": 28966387712
+    },
+    {
+      "title_id": "CUSA26997",
+      "titulo": "eFootball · US · 1.39",
+      "plataforma": "PS4",
+      "versao": "1.39",
+      "regiao": "USA",
+      "tamanho": 47915204608
+    },
+    {
+      "title_id": "CUSA17058",
+      "titulo": "El Hijo",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 3072720896
+    },
+    {
+      "title_id": "CUSA27286",
+      "titulo": "Eldest Souls",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 874512384
+    },
+    {
+      "title_id": "CUSA50617",
+      "titulo": "ELDEN RING NIGHTREIGN",
+      "plataforma": "PS4",
+      "versao": "1.20",
+      "regiao": "Europe",
+      "tamanho": 17784242176
+    },
+    {
+      "title_id": "CUSA43214",
+      "titulo": "Electrician",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 5166006272
+    },
+    {
+      "title_id": "CUSA01608",
+      "titulo": "Enter the Gungeon",
+      "plataforma": "PS4",
+      "versao": "1.16",
+      "regiao": "USA",
+      "tamanho": 339804160
+    },
+    {
+      "title_id": "CUSA01511",
+      "titulo": "Everybody's Gone To The Rapture",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 5172559872
+    },
+    {
+      "title_id": "CUSA25569",
+      "titulo": "Evil West",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "Europe",
+      "tamanho": 27467972608
+    },
+    {
+      "title_id": "CUSA23188",
+      "titulo": "Exit the Gungeon",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 424280064
+    },
+    {
+      "title_id": "CUSA44233",
+      "titulo": "Expeditions A Mudrunner Game",
+      "plataforma": "PS4",
+      "versao": "1.22",
+      "regiao": "Europe",
+      "tamanho": 20925251584
+    },
+    {
+      "title_id": "CUSA27236",
+      "titulo": "Rabbids Party of Legends",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 4746575872
+    },
+    {
+      "title_id": "CUSA13879",
+      "titulo": "RAD",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "USA",
+      "tamanho": 6245187584
+    },
+    {
+      "title_id": "CUSA10300",
+      "titulo": "RAGE 2",
+      "plataforma": "PS4",
+      "versao": "1.09",
+      "regiao": "Europe",
+      "tamanho": 53248786432
+    },
+    {
+      "title_id": "CUSA04196",
+      "titulo": "Rain World",
+      "plataforma": "PS4",
+      "versao": "1.12",
+      "regiao": "USA",
+      "tamanho": 4174774272
+    },
+    {
+      "title_id": "CUSA01073",
+      "titulo": "Ratchet & Clank",
+      "plataforma": "PS4",
+      "versao": "1.09",
+      "regiao": "Europe",
+      "tamanho": 24603983872
+    },
+    {
+      "title_id": "CUSA46987",
+      "titulo": "Ravenswatch",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 1737031680
+    },
+    {
+      "title_id": "CUSA00031",
+      "titulo": "Rayman Legends",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 8298102784
+    },
+    {
+      "title_id": "CUSA36843",
+      "titulo": "Red Dead Redemption",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 9692643328
+    },
+    {
+      "title_id": "CUSA08519",
+      "titulo": "Red Dead Redemption 2 · EU · 1.13 · SP",
+      "plataforma": "PS4",
+      "versao": "1.13",
+      "regiao": "Europe",
+      "tamanho": 92390686720
+    },
+    {
+      "title_id": "CUSA03041",
+      "titulo": "Red Dead Redemption 2 · US · 1.32",
+      "plataforma": "PS4",
+      "versao": "1.32",
+      "regiao": "USA",
+      "tamanho": 105760292864
+    },
+    {
+      "title_id": "CUSA09598",
+      "titulo": "Red Faction Guerrilla",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 27427143680
+    },
+    {
+      "title_id": "CUSA31411",
+      "titulo": "Redout 2",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "USA",
+      "tamanho": 10670440448
+    },
+    {
+      "title_id": "CUSA09171",
+      "titulo": "RESIDENT EVIL 2",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "Europe",
+      "tamanho": 24407179264
+    },
+    {
+      "title_id": "CUSA14123",
+      "titulo": "RESIDENT EVIL 3",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "Europe",
+      "tamanho": 22366650368
+    },
+    {
+      "title_id": "CUSA04885",
+      "titulo": "resident evil 4 (2005)",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 9181593600
+    },
+    {
+      "title_id": "CUSA33388",
+      "titulo": "Resident Evil 4",
+      "plataforma": "PS4",
+      "versao": "1.11",
+      "regiao": "Europe",
+      "tamanho": 39310262272
+    },
+    {
+      "title_id": "CUSA04437",
+      "titulo": "RESIDENT EVIL 5",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 16372793344
+    },
+    {
+      "title_id": "CUSA03840",
+      "titulo": "RESIDENT EVIL 6",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 13726187520
+    },
+    {
+      "title_id": "CUSA09473",
+      "titulo": "RESIDENT EVIL 7 biohazard",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 34400239616
+    },
+    {
+      "title_id": "CUSA03178",
+      "titulo": "Resident Evil Origins Collection",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 21456420864
+    },
+    {
+      "title_id": "CUSA06212",
+      "titulo": "RESIDENT EVIL REVELATIONS",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 16283336704
+    },
+    {
+      "title_id": "CUSA00924",
+      "titulo": "RESIDENT EVIL REVELATIONS 2",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "USA",
+      "tamanho": 23306436608
+    },
+    {
+      "title_id": "CUSA18017",
+      "titulo": "Resident Evil Village",
+      "plataforma": "PS4",
+      "versao": "1.12",
+      "regiao": "USA",
+      "tamanho": 36089954304
+    },
+    {
+      "title_id": "CUSA00038",
+      "titulo": "RESOGUN",
+      "plataforma": "PS4",
+      "versao": "1.10",
+      "regiao": "USA",
+      "tamanho": 702021632
+    },
+    {
+      "title_id": "CUSA16799",
+      "titulo": "Return of the Obra Dinn",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 911343616
+    },
+    {
+      "title_id": "CUSA52222",
+      "titulo": "Revenge of the Savage Planet",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 6329401344
+    },
+    {
+      "title_id": "CUSA05868",
+      "titulo": "Rez Infinite",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "USA",
+      "tamanho": 478740480
+    },
+    {
+      "title_id": "CUSA20488",
+      "titulo": "Ride 4",
+      "plataforma": "PS4",
+      "versao": "1.34",
+      "regiao": "USA",
+      "tamanho": 18861719552
+    },
+    {
+      "title_id": "CUSA06360",
+      "titulo": "RiME",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 4224319488
+    },
+    {
+      "title_id": "CUSA05794",
+      "titulo": "Rise of the Tomb Raider",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "USA",
+      "tamanho": 13071417344
+    },
+    {
+      "title_id": "CUSA16209",
+      "titulo": "Risk of Rain 2",
+      "plataforma": "PS4",
+      "versao": "1.18",
+      "regiao": "Europe",
+      "tamanho": 2498166784
+    },
+    {
+      "title_id": "CUSA02084",
+      "titulo": "Rock Band 4",
+      "plataforma": "PS4",
+      "versao": "2.21",
+      "regiao": "USA",
+      "tamanho": 11242373120
+    },
+    {
+      "title_id": "CUSA01163",
+      "titulo": "Rocket League",
+      "plataforma": "PS4",
+      "versao": "2.39",
+      "regiao": "USA",
+      "tamanho": 33150074880
+    },
+    {
+      "title_id": "CUSA00745",
+      "titulo": "Rocksmith 2014",
+      "plataforma": "PS4",
+      "versao": "1.10",
+      "regiao": "Europe",
+      "tamanho": 6907494400
+    },
+    {
+      "title_id": "CUSA00629",
+      "titulo": "Rogue Legacy",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 430637056
+    },
+    {
+      "title_id": "CUSA42371",
+      "titulo": "Rogue Legacy 2",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 895877120
+    },
+    {
+      "title_id": "CUSA34254",
+      "titulo": "ROLLERDROME",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 1287585792
+    },
+    {
+      "title_id": "CUSA09267",
+      "titulo": "A Hat in Time",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 7746420736
+    },
+    {
+      "title_id": "CUSA29979",
+      "titulo": "A Monster's Expedition",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 489095168
+    },
+    {
+      "title_id": "CUSA10812",
+      "titulo": "A Plague Tale Innocence",
+      "plataforma": "PS4",
+      "versao": "1.09",
+      "regiao": "Europe",
+      "tamanho": 38209585152
+    },
+    {
+      "title_id": "CUSA30277",
+      "titulo": "A Short Hike",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 308281344
+    },
+    {
+      "title_id": "CUSA07995",
+      "titulo": "A Way Out",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 17402822656
+    },
+    {
+      "title_id": "CUSA05148",
+      "titulo": "Absolute Drift",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 189136896
+    },
+    {
+      "title_id": "CUSA03364",
+      "titulo": "ABZU",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 2311192576
+    },
+    {
+      "title_id": "CUSA45443",
+      "titulo": "Ace Attorney Investigations Collection",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Japan",
+      "tamanho": 7489781760
+    },
+    {
+      "title_id": "CUSA07202",
+      "titulo": "ACE COMBAT 7 SKIES UNKNOWN",
+      "plataforma": "PS4",
+      "versao": "2.20",
+      "regiao": "Europe",
+      "tamanho": 42170646528
+    },
+    {
+      "title_id": "CUSA02572",
+      "titulo": "ADR1FT",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 2004353024
+    },
+    {
+      "title_id": "CUSA24653",
+      "titulo": "Alan Wake",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "Europe",
+      "tamanho": 30468538368
+    },
+    {
+      "title_id": "CUSA00362",
+      "titulo": "Alien Isolation",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 22549692416
+    },
+    {
+      "title_id": "CUSA05882",
+      "titulo": "Amnesia Collection",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "USA",
+      "tamanho": 3556507648
+    },
+    {
+      "title_id": "CUSA19254",
+      "titulo": "Amnesia Rebirth",
+      "plataforma": "PS4",
+      "versao": "1.30",
+      "regiao": "USA",
+      "tamanho": 17873240064
+    },
+    {
+      "title_id": "CUSA40994",
+      "titulo": "Amnesia The Bunker",
+      "plataforma": "PS4",
+      "versao": "1.81",
+      "regiao": "USA",
+      "tamanho": 9105637376
+    },
+    {
+      "title_id": "CUSA02480",
+      "titulo": "Amplitude",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 2452226048
+    },
+    {
+      "title_id": "CUSA14954",
+      "titulo": "Ancestors Legacy",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "Europe",
+      "tamanho": 12358320128
+    },
+    {
+      "title_id": "CUSA13248",
+      "titulo": "Ancestors The Humankind Odyssey",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 4941742080
+    },
+    {
+      "title_id": "CUSA00602",
+      "titulo": "Another World",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 150667264
+    },
+    {
+      "title_id": "CUSA06782",
+      "titulo": "ARK Survival Evolved",
+      "plataforma": "PS4",
+      "versao": "2.98",
+      "regiao": "Europe",
+      "tamanho": 99383443456
+    },
+    {
+      "title_id": "CUSA32599",
+      "titulo": "ARMORED CORE VI FIRES OF RUBICON",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "Europe",
+      "tamanho": 25085476864
+    },
+    {
+      "title_id": "CUSA14332",
+      "titulo": "Ashen",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 6271598592
+    },
+    {
+      "title_id": "CUSA03440",
+      "titulo": "Assassin's Creed Chronicles Trilogy",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 11250958336
+    },
+    {
+      "title_id": "CUSA11560",
+      "titulo": "Assassin's Creed III",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 36616667136
+    },
+    {
+      "title_id": "CUSA00009",
+      "titulo": "Assassin's Creed IV Black Flag",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 23296475136
+    },
+    {
+      "title_id": "CUSA33151",
+      "titulo": "Assassin's Creed Mirage",
+      "plataforma": "PS4",
+      "versao": "1.11",
+      "regiao": "Europe",
+      "tamanho": 39798374400
+    },
+    {
+      "title_id": "CUSA09311",
+      "titulo": "Assassin's Creed Odyssey",
+      "plataforma": "PS4",
+      "versao": "1.56",
+      "regiao": "USA",
+      "tamanho": 97225015296
+    },
+    {
+      "title_id": "CUSA05625",
+      "titulo": "Assassin's Creed Origins",
+      "plataforma": "PS4",
+      "versao": "1.44",
+      "regiao": "Europe",
+      "tamanho": 70797033472
+    },
+    {
+      "title_id": "CUSA02376",
+      "titulo": "Assassin's Creed Syndicate",
+      "plataforma": "PS4",
+      "versao": "1.52",
+      "regiao": "Europe",
+      "tamanho": 58332938240
+    },
+    {
+      "title_id": "CUSA10123",
+      "titulo": "Assassin's Creed Rogue",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 8224833536
+    },
+    {
+      "title_id": "CUSA04893",
+      "titulo": "Assassin's Creed The Ezio Collection",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 35887054848
+    },
+    {
+      "title_id": "CUSA00605",
+      "titulo": "Assassin's Creed Unity",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "Europe",
+      "tamanho": 46284275712
+    },
+    {
+      "title_id": "CUSA18536",
+      "titulo": "Assassin's Creed Valhalla",
+      "plataforma": "PS4",
+      "versao": "8.00",
+      "regiao": "Europe",
+      "tamanho": 91063386112
+    },
+    {
+      "title_id": "CUSA01830",
+      "titulo": "Assetto Corsa",
+      "plataforma": "PS4",
+      "versao": "1.20",
+      "regiao": "USA",
+      "tamanho": 22223060992
+    },
+    {
+      "title_id": "CUSA17266",
+      "titulo": "Assetto Corsa Competizione",
+      "plataforma": "PS4",
+      "versao": "1.12",
+      "regiao": "Europe",
+      "tamanho": 11574640640
+    },
+    {
+      "title_id": "CUSA16473",
+      "titulo": "ASTRONEER",
+      "plataforma": "PS4",
+      "versao": "1.64",
+      "regiao": "USA",
+      "tamanho": 1678049280
+    },
+    {
+      "title_id": "CUSA07214",
+      "titulo": "Atari Flashback Classics vol.1",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 281083904
+    },
+    {
+      "title_id": "CUSA07213",
+      "titulo": "Atari Flashback Classics vol.2",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 287309824
+    },
+    {
+      "title_id": "CUSA42503",
+      "titulo": "Atomfall",
+      "plataforma": "PS4",
+      "versao": "1.22",
+      "regiao": "USA",
+      "tamanho": 36097818624
+    },
+    {
+      "title_id": "CUSA09458",
+      "titulo": "Atari Flashback Classics vol.3",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 97386496
+    },
+    {
+      "title_id": "CUSA37321",
+      "titulo": "Atomic Heart",
+      "plataforma": "PS4",
+      "versao": "1.29",
+      "regiao": "Europe",
+      "tamanho": 32376487936
+    },
+    {
+      "title_id": "CUSA03804",
+      "titulo": "Attack on Titan",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 13694533632
+    },
+    {
+      "title_id": "CUSA08956",
+      "titulo": "Attack On Titan 2",
+      "plataforma": "PS4",
+      "versao": "1.11",
+      "regiao": "USA",
+      "tamanho": 33302052864
+    },
+    {
+      "title_id": "CUSA18271",
+      "titulo": "AVICII Invector",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "USA",
+      "tamanho": 2837446656
+    },
+    {
+      "title_id": "CUSA01230",
+      "titulo": "Axiom Verge",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "USA",
+      "tamanho": 172097536
+    },
+    {
+      "title_id": "CUSA29346",
+      "titulo": "Axiom Verge 2",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 208404480
+    },
+    {
+      "title_id": "CUSA02537",
+      "titulo": "Back to Bed",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 245760000
+    },
+    {
+      "title_id": "CUSA10606",
+      "titulo": "Bad North",
+      "plataforma": "PS4",
+      "versao": "2.00",
+      "regiao": "Europe",
+      "tamanho": 261619712
+    },
+    {
+      "title_id": "CUSA24813",
+      "titulo": "BALAN WONDERWORLD",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 10193141760
+    },
+    {
+      "title_id": "CUSA47498",
+      "titulo": "Balatro",
+      "plataforma": "PS4",
+      "versao": "1.14",
+      "regiao": "USA",
+      "tamanho": 273678336
+    },
+    {
+      "title_id": "CUSA27222",
+      "titulo": "Backbone",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 2307194880
+    },
+    {
+      "title_id": "CUSA15671",
+      "titulo": "Baldur's Gate and Baldur's Gate II",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 6714097664
+    },
+    {
+      "title_id": "CUSA34530",
+      "titulo": "Baldur's Gate Dark Alliance II",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 3798335488
+    },
+    {
+      "title_id": "CUSA04744",
+      "titulo": "Batman Arkham Asylum",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 18395299840
+    },
+    {
+      "title_id": "CUSA04602",
+      "titulo": "Batman Arkham City",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 27921285120
+    },
+    {
+      "title_id": "CUSA00135",
+      "titulo": "BATMAN ARKHAM KNIGHT",
+      "plataforma": "PS4",
+      "versao": "1.18",
+      "regiao": "Europe",
+      "tamanho": 54396387328
+    },
+    {
+      "title_id": "CUSA02429",
+      "titulo": "Battlefield 1",
+      "plataforma": "PS4",
+      "versao": "1.27",
+      "regiao": "USA",
+      "tamanho": 71635763200
+    },
+    {
+      "title_id": "CUSA00049",
+      "titulo": "Battlefield 4",
+      "plataforma": "PS4",
+      "versao": "1.24",
+      "regiao": "Europe",
+      "tamanho": 32466010112
+    },
+    {
+      "title_id": "CUSA00633",
+      "titulo": "Battlefield Hardline",
+      "plataforma": "PS4",
+      "versao": "1.09",
+      "regiao": "Europe",
+      "tamanho": 35746217984
+    },
+    {
+      "title_id": "CUSA08724",
+      "titulo": "Battlefield V",
+      "plataforma": "PS4",
+      "versao": "1.38",
+      "regiao": "USA",
+      "tamanho": 82267144192
+    },
+    {
+      "title_id": "CUSA04286",
+      "titulo": "BATTLESHIP",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 1246167040
+    },
+    {
+      "title_id": "CUSA16163",
+      "titulo": "Bayonetta",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 9872801792
+    },
+    {
+      "title_id": "CUSA13615",
+      "titulo": "Beat Cop",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 232259584
+    },
+    {
+      "title_id": "CUSA18459",
+      "titulo": "BELOW",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 3446603776
+    },
+    {
+      "title_id": "CUSA38355",
+      "titulo": "Bendy and the Dark Revival",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 3939893248
+    },
+    {
+      "title_id": "CUSA13637",
+      "titulo": "Bendy and the Ink Machine",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 1817116672
+    },
+    {
+      "title_id": "CUSA00512",
+      "titulo": "Beyond Two Souls",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 24926748672
+    },
+    {
+      "title_id": "CUSA09848",
+      "titulo": "Biomutant",
+      "plataforma": "PS4",
+      "versao": "2.09",
+      "regiao": "Europe",
+      "tamanho": 7425818624
+    },
+    {
+      "title_id": "CUSA03980",
+      "titulo": "Bioshock Infinite",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 27866234880
+    },
+    {
+      "title_id": "CUSA03985",
+      "titulo": "BioShock The Collection",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 22231777280
+    },
+    {
+      "title_id": "CUSA40851",
+      "titulo": "Black Skylands",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "Europe",
+      "tamanho": 1031602176
+    },
+    {
+      "title_id": "CUSA18085",
+      "titulo": "Blair Witch",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 10741284864
+    },
+    {
+      "title_id": "CUSA16275",
+      "titulo": "Blasphemous",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "USA",
+      "tamanho": 1253965824
+    },
+    {
+      "title_id": "CUSA44317",
+      "titulo": "Blasphemous 2",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 2814967808
+    },
+    {
+      "title_id": "CUSA03173",
+      "titulo": "Bloodborne",
+      "plataforma": "PS4",
+      "versao": "1.09",
+      "regiao": "Europe",
+      "tamanho": 28627435520
+    },
+    {
+      "title_id": "CUSA28188",
+      "titulo": "Bonfire Peaks",
+      "plataforma": "PS4",
+      "versao": "1.23",
+      "regiao": "Europe",
+      "tamanho": 794165248
+    },
+    {
+      "title_id": "CUSA10455",
+      "titulo": "Borderlands",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "USA",
+      "tamanho": 10584588288
+    },
+    {
+      "title_id": "CUSA01401",
+      "titulo": "Borderlands 2 + The Pre-Sequel",
+      "plataforma": "PS4",
+      "versao": "1.10",
+      "regiao": "USA",
+      "tamanho": 23777312768
+    },
+    {
+      "title_id": "CUSA07823",
+      "titulo": "Borderlands 3",
+      "plataforma": "PS4",
+      "versao": "1.30",
+      "regiao": "USA",
+      "tamanho": 56100192256
+    },
+    {
+      "title_id": "CUSA04380",
+      "titulo": "Bound",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 1546977280
+    },
+    {
+      "title_id": "CUSA12312",
+      "titulo": "Braid",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "USA",
+      "tamanho": 2302869504
+    },
+    {
+      "title_id": "CUSA35719",
+      "titulo": "Bramble The Mountain King",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 6807945216
+    },
+    {
+      "title_id": "CUSA05330",
+      "titulo": "Brawlhalla",
+      "plataforma": "PS4",
+      "versao": "10.50",
+      "regiao": "Europe",
+      "tamanho": 716898304
+    },
+    {
+      "title_id": "CUSA03887",
+      "titulo": "Broforce",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "Europe",
+      "tamanho": 453181440
+    },
+    {
+      "title_id": "CUSA40582",
+      "titulo": "Brotato",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 384565248
+    },
+    {
+      "title_id": "CUSA24504",
+      "titulo": "Bugsnax",
+      "plataforma": "PS4",
+      "versao": "2.08",
+      "regiao": "USA",
+      "tamanho": 5538709504
+    },
+    {
+      "title_id": "CUSA07188",
+      "titulo": "Bulletstorm",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 12815106048
+    },
+    {
+      "title_id": "CUSA10866",
+      "titulo": "Burnout Paradise",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 6779895808
+    },
+    {
+      "title_id": "CUSA14925",
+      "titulo": "Bus Simulator 21",
+      "plataforma": "PS4",
+      "versao": "2.28",
+      "regiao": "Europe",
+      "tamanho": 5997395968
+    },
+    {
+      "title_id": "CUSA07853",
+      "titulo": "BUTCHER",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 126222336
+    },
+    {
+      "title_id": "CUSA04730",
+      "titulo": "Call of Cthulhu",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "USA",
+      "tamanho": 10516824064
+    },
+    {
+      "title_id": "CUSA00803",
+      "titulo": "Call of Duty Advanced Warfare",
+      "plataforma": "PS4",
+      "versao": "1.24",
+      "regiao": "USA",
+      "tamanho": 66965143552
+    },
+    {
+      "title_id": "CUSA11100",
+      "titulo": "Call of Duty Black Ops 4",
+      "plataforma": "PS4",
+      "versao": "1.26",
+      "regiao": "USA",
+      "tamanho": 105904996352
+    },
+    {
+      "title_id": "CUSA23827",
+      "titulo": "Call of Duty Black Ops 6",
+      "plataforma": "PS4",
+      "versao": "1.58",
+      "regiao": "USA",
+      "tamanho": 44044189696
+    },
+    {
+      "title_id": "CUSA15010",
+      "titulo": "Call of Duty Black Ops Cold War",
+      "plataforma": "PS4",
+      "versao": "1.41",
+      "regiao": "USA",
+      "tamanho": 156407693312
+    },
+    {
+      "title_id": "CUSA02290",
+      "titulo": "Call of Duty Black Ops III",
+      "plataforma": "PS4",
+      "versao": "1.33",
+      "regiao": "USA",
+      "tamanho": 102446333952
+    },
+    {
+      "title_id": "CUSA00018",
+      "titulo": "Call of Duty Ghosts",
+      "plataforma": "PS4",
+      "versao": "1.21",
+      "regiao": "USA",
+      "tamanho": 45208698880
+    },
+    {
+      "title_id": "CUSA04762",
+      "titulo": "Call of Duty Infinite Warfare",
+      "plataforma": "PS4",
+      "versao": "1.25",
+      "regiao": "USA",
+      "tamanho": 92160131072
+    },
+    {
+      "title_id": "CUSA03522",
+      "titulo": "Call of Duty Modern Warfare (2007)",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 38878969856
+    },
+    {
+      "title_id": "CUSA08829",
+      "titulo": "Call of Duty Modern Warfare",
+      "plataforma": "PS4",
+      "versao": "1.67",
+      "regiao": "USA",
+      "tamanho": 149985886208
+    },
+    {
+      "title_id": "CUSA07904",
+      "titulo": "Call of Duty Modern Warfare 2 (2009)",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 46195736576
+    },
+    {
+      "title_id": "CUSA34029",
+      "titulo": "Call of Duty Modern Warfare II",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "Europe",
+      "tamanho": 59535523840
+    },
+    {
+      "title_id": "CUSA34083",
+      "titulo": "Call of Duty Modern Warfare III",
+      "plataforma": "PS4",
+      "versao": "1.33",
+      "regiao": "USA",
+      "tamanho": 65192722432
+    },
+    {
+      "title_id": "CUSA24041",
+      "titulo": "Call of Duty Vanguard",
+      "plataforma": "PS4",
+      "versao": "1.26",
+      "regiao": "USA",
+      "tamanho": 64232161280
+    },
+    {
+      "title_id": "CUSA05969",
+      "titulo": "Call of Duty WWII",
+      "plataforma": "PS4",
+      "versao": "1.25",
+      "regiao": "USA",
+      "tamanho": 96102711296
+    },
+    {
+      "title_id": "CUSA23370",
+      "titulo": "Call Of The Sea",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 5634523136
+    },
+    {
+      "title_id": "CUSA27770",
+      "titulo": "Carrion",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 251002880
+    },
+    {
+      "title_id": "CUSA23985",
+      "titulo": "Carto",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 605487104
+    },
+    {
+      "title_id": "CUSA14836",
+      "titulo": "Catherine",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 13124829184
+    },
+    {
+      "title_id": "CUSA11302",
+      "titulo": "Celeste",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "USA",
+      "tamanho": 1424752640
+    },
+    {
+      "title_id": "CUSA29547",
+      "titulo": "Chained Echoes",
+      "plataforma": "PS4",
+      "versao": "1.13",
+      "regiao": "Europe",
+      "tamanho": 811139072
+    },
+    {
+      "title_id": "CUSA28037",
+      "titulo": "Chernobylite",
+      "plataforma": "PS4",
+      "versao": "1.12",
+      "regiao": "Europe",
+      "tamanho": 11401953280
+    },
+    {
+      "title_id": "CUSA06580",
+      "titulo": "Chess Ultra",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 2386165760
+    },
+    {
+      "title_id": "CUSA20204",
+      "titulo": "Chicken Police",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 3360423936
+    },
+    {
+      "title_id": "CUSA00339",
+      "titulo": "Child of Light",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 2276917248
+    },
+    {
+      "title_id": "CUSA12286",
+      "titulo": "Chimparty",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 2623602688
+    },
+    {
+      "title_id": "CUSA06548",
+      "titulo": "Cities Skylines",
+      "plataforma": "PS4",
+      "versao": "16.02",
+      "regiao": "USA",
+      "tamanho": 7613972480
+    },
+    {
+      "title_id": "CUSA40576",
+      "titulo": "Citizen Sleeper",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "Europe",
+      "tamanho": 503447552
+    },
+    {
+      "title_id": "CUSA34963",
+      "titulo": "Cocoon",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 1515716608
+    },
+    {
+      "title_id": "CUSA10410",
+      "titulo": "CODE VEIN",
+      "plataforma": "PS4",
+      "versao": "1.53",
+      "regiao": "USA",
+      "tamanho": 30987845632
+    },
+    {
+      "title_id": "CUSA32951",
+      "titulo": "Coffee Talk Episode 2 Hibiscus & Butterfly",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 447086592
+    },
+    {
+      "title_id": "CUSA18112",
+      "titulo": "CoffeeTalk",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "Europe",
+      "tamanho": 335806464
+    },
+    {
+      "title_id": "CUSA10486",
+      "titulo": "Conan Exiles",
+      "plataforma": "PS4",
+      "versao": "1.80",
+      "regiao": "Europe",
+      "tamanho": 95708708864
+    },
+    {
+      "title_id": "CUSA11834",
+      "titulo": "Concrete Genie",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "USA",
+      "tamanho": 8818393088
+    },
+    {
+      "title_id": "CUSA11454",
+      "titulo": "Control",
+      "plataforma": "PS4",
+      "versao": "1.12",
+      "regiao": "Europe",
+      "tamanho": 37168283648
+    },
+    {
+      "title_id": "CUSA23970",
+      "titulo": "Cook, Serve, Delicious! 3",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 1491927040
+    },
+    {
+      "title_id": "CUSA19035",
+      "titulo": "Crash Bandicoot 4 It's About Time",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "USA",
+      "tamanho": 22707961856
+    },
+    {
+      "title_id": "CUSA07399",
+      "titulo": "Crash Bandicoot N. Sane Trilogy",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "Europe",
+      "tamanho": 23207346176
+    },
+    {
+      "title_id": "CUSA13795",
+      "titulo": "Crash Team Racing Nitro-Fueled",
+      "plataforma": "PS4",
+      "versao": "1.21",
+      "regiao": "USA",
+      "tamanho": 21934243840
+    },
+    {
+      "title_id": "CUSA18962",
+      "titulo": "Creature in the Well",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 847839232
+    },
+    {
+      "title_id": "CUSA43293",
+      "titulo": "Cricket 24",
+      "plataforma": "PS4",
+      "versao": "1.30",
+      "regiao": "Europe",
+      "tamanho": 53365899264
+    },
+    {
+      "title_id": "CUSA31349",
+      "titulo": "CRISIS CORE FINAL FANTASY VII",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 20221329408
+    },
+    {
+      "title_id": "CUSA10268",
+      "titulo": "Crossing Souls",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "USA",
+      "tamanho": 1172701184
+    },
+    {
+      "title_id": "CUSA45566",
+      "titulo": "Crow Country",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 799801344
+    },
+    {
+      "title_id": "CUSA03610",
+      "titulo": "Crypt of the Necrodancer",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "USA",
+      "tamanho": 2762801152
+    },
+    {
+      "title_id": "CUSA18671",
+      "titulo": "Crysis",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 11297685504
+    },
+    {
+      "title_id": "CUSA18672",
+      "titulo": "Crysis 2",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 15788343296
+    },
+    {
+      "title_id": "CUSA18673",
+      "titulo": "Crysis 3",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 8560246784
+    },
+    {
+      "title_id": "CUSA32184",
+      "titulo": "Cult of the Lamb",
+      "plataforma": "PS4",
+      "versao": "1.29",
+      "regiao": "Europe",
+      "tamanho": 4415946752
+    },
+    {
+      "title_id": "CUSA20499",
+      "titulo": "Cuphead",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "USA",
+      "tamanho": 5418582016
+    },
+    {
+      "title_id": "CUSA10749",
+      "titulo": "Dandara",
+      "plataforma": "PS4",
+      "versao": "1.17",
+      "regiao": "USA",
+      "tamanho": 534249472
+    },
+    {
+      "title_id": "CUSA04398",
+      "titulo": "Dangerous Golf",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 6008340480
+    },
+    {
+      "title_id": "CUSA08495",
+      "titulo": "DARK SOULS",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 7250509824
+    },
+    {
+      "title_id": "CUSA01589",
+      "titulo": "DARK SOULS II",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 11394023424
+    },
+    {
+      "title_id": "CUSA07439",
+      "titulo": "DARK SOULS III",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 23461036032
+    },
+    {
+      "title_id": "CUSA05275",
+      "titulo": "Darksiders",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 17458528256
+    },
+    {
+      "title_id": "CUSA12979",
+      "titulo": "Darksiders Genesis",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 9010937856
+    },
+    {
+      "title_id": "CUSA02419",
+      "titulo": "Darksiders II",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 13750566912
+    },
+    {
+      "title_id": "CUSA08798",
+      "titulo": "Darksiders III",
+      "plataforma": "PS4",
+      "versao": "1.11",
+      "regiao": "Europe",
+      "tamanho": 22828810240
+    },
+    {
+      "title_id": "CUSA13413",
+      "titulo": "Darkwood",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "USA",
+      "tamanho": 2189361152
+    },
+    {
+      "title_id": "CUSA45600",
+      "titulo": "DAVE THE DIVER",
+      "plataforma": "PS4",
+      "versao": "1.23",
+      "regiao": "Europe",
+      "tamanho": 3423993856
+    },
+    {
+      "title_id": "CUSA01959",
+      "titulo": "Day of the Tentacle",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 1835401216
+    },
+    {
+      "title_id": "CUSA09175",
+      "titulo": "DAYS GONE",
+      "plataforma": "PS4",
+      "versao": "1.81",
+      "regiao": "Europe",
+      "tamanho": 34554118144
+    },
+    {
+      "title_id": "CUSA10484",
+      "titulo": "Dead Cells",
+      "plataforma": "PS4",
+      "versao": "1.51",
+      "regiao": "Europe",
+      "tamanho": 2461270016
+    },
+    {
+      "title_id": "CUSA03291",
+      "titulo": "Dead Island",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 4719443968
+    },
+    {
+      "title_id": "CUSA27043",
+      "titulo": "Dead Island 2",
+      "plataforma": "PS4",
+      "versao": "1.10",
+      "regiao": "Europe",
+      "tamanho": 24618860544
+    },
+    {
+      "title_id": "CUSA03290",
+      "titulo": "Dead Island Riptide",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 4803592192
+    },
+    {
+      "title_id": "CUSA00236",
+      "titulo": "Dead Nation",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 2337538048
+    },
+    {
+      "title_id": "CUSA04513",
+      "titulo": "DEAD RISING",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 8049262592
+    },
+    {
+      "title_id": "CUSA04313",
+      "titulo": "Dead Rising 2",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 8105361408
+    },
+    {
+      "title_id": "CUSA04273",
+      "titulo": "Dead Rising 2 Off The Record",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 6202327040
+    },
+    {
+      "title_id": "CUSA08558",
+      "titulo": "Dead Rising 4 Frank's Big Package",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 56604426240
+    },
+    {
+      "title_id": "CUSA04434",
+      "titulo": "Deadlight",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 3727294464
+    },
+    {
+      "title_id": "CUSA03245",
+      "titulo": "Deadpool",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 5497815040
+    },
+    {
+      "title_id": "CUSA12605",
+      "titulo": "DEATH STRANDING",
+      "plataforma": "PS4",
+      "versao": "1.12",
+      "regiao": "Europe",
+      "tamanho": 45375881216
+    },
+    {
+      "title_id": "CUSA30423",
+      "titulo": "Death's Door",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 1044905984
+    },
+    {
+      "title_id": "CUSA15094",
+      "titulo": "Deep Rock Galactic",
+      "plataforma": "PS4",
+      "versao": "1.43",
+      "regiao": "Europe",
+      "tamanho": 3063414784
+    },
+    {
+      "title_id": "CUSA31748",
+      "titulo": "Despot's Game",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "Europe",
+      "tamanho": 696647680
+    },
+    {
+      "title_id": "CUSA14899",
+      "titulo": "Destroy All Humans!",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "USA",
+      "tamanho": 16655056896
+    },
+    {
+      "title_id": "CUSA36167",
+      "titulo": "Destroy All Humans! 2",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 21429551104
+    },
+    {
+      "title_id": "CUSA08344",
+      "titulo": "Detroit Become Human",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "USA",
+      "tamanho": 43060625408
+    },
+    {
+      "title_id": "CUSA01836",
+      "titulo": "Deus Ex Mankind Divided",
+      "plataforma": "PS4",
+      "versao": "1.14",
+      "regiao": "Europe",
+      "tamanho": 59235368960
+    },
+    {
+      "title_id": "CUSA01599",
+      "titulo": "Devil May Cry 4",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Japan",
+      "tamanho": 18234540032
+    },
+    {
+      "title_id": "CUSA08216",
+      "titulo": "Devil May Cry 5",
+      "plataforma": "PS4",
+      "versao": "1.10",
+      "regiao": "USA",
+      "tamanho": 37034328064
+    },
+    {
+      "title_id": "CUSA09263",
+      "titulo": "Devil May Cry Trilogy",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 6914506752
+    },
+    {
+      "title_id": "CUSA18937",
+      "titulo": "Diablo II",
+      "plataforma": "PS4",
+      "versao": "1.23",
+      "regiao": "USA",
+      "tamanho": 16393502720
+    },
+    {
+      "title_id": "CUSA00433",
+      "titulo": "Diablo III Reaper of Souls",
+      "plataforma": "PS4",
+      "versao": "1.46",
+      "regiao": "Europe",
+      "tamanho": 20709048320
+    },
+    {
+      "title_id": "CUSA16195",
+      "titulo": "DIRT 5",
+      "plataforma": "PS4",
+      "versao": "6.02",
+      "regiao": "USA",
+      "tamanho": 36671193088
+    },
+    {
+      "title_id": "CUSA03648",
+      "titulo": "DiRT Rally",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 40616591360
+    },
+    {
+      "title_id": "CUSA12819",
+      "titulo": "DiRT Rally 2.0",
+      "plataforma": "PS4",
+      "versao": "1.29",
+      "regiao": "USA",
+      "tamanho": 60122005504
+    },
+    {
+      "title_id": "CUSA07970",
+      "titulo": "Disc Jam",
+      "plataforma": "PS4",
+      "versao": "1.20",
+      "regiao": "Europe",
+      "tamanho": 1179582464
+    },
+    {
+      "title_id": "CUSA26506",
+      "titulo": "Disco Elysium",
+      "plataforma": "PS4",
+      "versao": "1.19",
+      "regiao": "USA",
+      "tamanho": 8797945856
+    },
+    {
+      "title_id": "CUSA02230",
+      "titulo": "Dishonored",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 18721865728
+    },
+    {
+      "title_id": "CUSA03603",
+      "titulo": "Dishonored 2",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "Europe",
+      "tamanho": 49607933952
+    },
+    {
+      "title_id": "CUSA08781",
+      "titulo": "Dishonored Death of the Outsider",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 26665811968
+    },
+    {
+      "title_id": "CUSA42649",
+      "titulo": "Disney Epic Mickey",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "Europe",
+      "tamanho": 11774132224
+    },
+    {
+      "title_id": "CUSA02762",
+      "titulo": "Divinity Original Sin",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "Europe",
+      "tamanho": 8355905536
+    },
+    {
+      "title_id": "CUSA11898",
+      "titulo": "Divinity Original Sin 2",
+      "plataforma": "PS4",
+      "versao": "1.15",
+      "regiao": "Europe",
+      "tamanho": 20707147776
+    },
+    {
+      "title_id": "CUSA01022",
+      "titulo": "DmC Devil May Cry",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 17599102976
+    },
+    {
+      "title_id": "CUSA27999",
+      "titulo": "Doki Doki Literature Club",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "USA",
+      "tamanho": 1769996288
+    },
+    {
+      "title_id": "CUSA04236",
+      "titulo": "Don't Starve Together",
+      "plataforma": "PS4",
+      "versao": "3.15",
+      "regiao": "USA",
+      "tamanho": 3035627520
+    },
+    {
+      "title_id": "CUSA15565",
+      "titulo": "DOOM (1993)",
+      "plataforma": "PS4",
+      "versao": "1.09",
+      "regiao": "Europe",
+      "tamanho": 385875968
+    },
+    {
+      "title_id": "CUSA02092",
+      "titulo": "DOOM",
+      "plataforma": "PS4",
+      "versao": "1.12",
+      "regiao": "Europe",
+      "tamanho": 53467021312
+    },
+    {
+      "title_id": "CUSA15595",
+      "titulo": "DOOM 2 (1994)",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "USA",
+      "tamanho": 508952576
+    },
+    {
+      "title_id": "CUSA16286",
+      "titulo": "Doom 3",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 4066050048
+    },
+    {
+      "title_id": "CUSA13338",
+      "titulo": "DOOM Eternal",
+      "plataforma": "PS4",
+      "versao": "1.26",
+      "regiao": "USA",
+      "tamanho": 93375954944
+    },
+    {
+      "title_id": "CUSA04550",
+      "titulo": "Downwell",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 55181312
+    },
+    {
+      "title_id": "CUSA00220",
+      "titulo": "Dragon Age Inquisition",
+      "plataforma": "PS4",
+      "versao": "1.12",
+      "regiao": "USA",
+      "tamanho": 39846871040
+    },
+    {
+      "title_id": "CUSA08992",
+      "titulo": "DRAGON BALL FighterZ",
+      "plataforma": "PS4",
+      "versao": "1.38",
+      "regiao": "Europe",
+      "tamanho": 5764087808
+    },
+    {
+      "title_id": "CUSA01186",
+      "titulo": "DRAGON BALL XENOVERSE",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "Europe",
+      "tamanho": 10231742464
+    },
+    {
+      "title_id": "CUSA05088",
+      "titulo": "DRAGON BALL XENOVERSE 2",
+      "plataforma": "PS4",
+      "versao": "1.45",
+      "regiao": "Europe",
+      "tamanho": 23551868928
+    },
+    {
+      "title_id": "CUSA14835",
+      "titulo": "DRAGON BALL Z KAKAROT",
+      "plataforma": "PS4",
+      "versao": "2.11",
+      "regiao": "Europe",
+      "tamanho": 53435105280
+    },
+    {
+      "title_id": "CUSA05170",
+      "titulo": "DRAGON QUEST BUILDERS",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 907280384
+    },
+    {
+      "title_id": "CUSA11230",
+      "titulo": "DRAGON QUEST BUILDERS 2",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 2453209088
+    },
+    {
+      "title_id": "CUSA06740",
+      "titulo": "DRAGON QUEST HEROES II",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "Europe",
+      "tamanho": 22571646976
+    },
+    {
+      "title_id": "CUSA02769",
+      "titulo": "DRAGON QUEST HEROES The World Tree's Woe and the Blight Below",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 23614783488
+    },
+    {
+      "title_id": "CUSA08546",
+      "titulo": "DRAGON QUEST XI Echoes of an Elusive Age",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 30723473408
+    },
+    {
+      "title_id": "CUSA18600",
+      "titulo": "DRAGON QUEST XI S Echoes of an Elusive Age",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 30268850176
+    },
+    {
+      "title_id": "CUSA07340",
+      "titulo": "Dragon's Dogma Dark Arisen",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 17104699392
+    },
+    {
+      "title_id": "CUSA04301",
+      "titulo": "Dreams",
+      "plataforma": "PS4",
+      "versao": "2.64",
+      "regiao": "Europe",
+      "tamanho": 9146662912
+    },
+    {
+      "title_id": "CUSA35761",
+      "titulo": "DREDGE",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "Europe",
+      "tamanho": 869859328
+    },
+    {
+      "title_id": "CUSA00003",
+      "titulo": "DRIVECLUB",
+      "plataforma": "PS4",
+      "versao": "1.28",
+      "regiao": "Europe",
+      "tamanho": 34894381056
+    },
+    {
+      "title_id": "CUSA12555",
+      "titulo": "Dying Light 2 Stay Human",
+      "plataforma": "PS4",
+      "versao": "1.56",
+      "regiao": "Europe",
+      "tamanho": 37988204544
+    },
+    {
+      "title_id": "CUSA03991",
+      "titulo": "Dying Light The Following",
+      "plataforma": "PS4",
+      "versao": "1.31",
+      "regiao": "Europe",
+      "tamanho": 18575196160
+    },
+    {
+      "title_id": "CUSA28371",
+      "titulo": "F.I.S.T.",
+      "plataforma": "PS4",
+      "versao": "1.22",
+      "regiao": "Europe",
+      "tamanho": 13373079552
+    },
+    {
+      "title_id": "CUSA44372",
+      "titulo": "F1 24",
+      "plataforma": "PS4",
+      "versao": "1.18",
+      "regiao": "Europe",
+      "tamanho": 36835885056
+    },
+    {
+      "title_id": "CUSA02962",
+      "titulo": "Fallout 4",
+      "plataforma": "PS4",
+      "versao": "1.37",
+      "regiao": "Europe",
+      "tamanho": 35316105216
+    },
+    {
+      "title_id": "CUSA28066",
+      "titulo": "FAR Changing Tides",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 1265565696
+    },
+    {
+      "title_id": "CUSA10326",
+      "titulo": "Far Cry 3",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 5459279872
+    },
+    {
+      "title_id": "CUSA29007",
+      "titulo": "Far Cry 3 Blood Dragon",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 3147497472
+    },
+    {
+      "title_id": "CUSA00496",
+      "titulo": "Far Cry 4",
+      "plataforma": "PS4",
+      "versao": "1.07",
+      "regiao": "USA",
+      "tamanho": 23627104256
+    },
+    {
+      "title_id": "CUSA05904",
+      "titulo": "Far Cry 5",
+      "plataforma": "PS4",
+      "versao": "1.19",
+      "regiao": "USA",
+      "tamanho": 41957195776
+    },
+    {
+      "title_id": "CUSA15778",
+      "titulo": "Far Cry 6",
+      "plataforma": "PS4",
+      "versao": "1.12",
+      "regiao": "Europe",
+      "tamanho": 58230439936
+    },
+    {
+      "title_id": "CUSA13917",
+      "titulo": "Far Cry New Dawn",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "USA",
+      "tamanho": 18841075712
+    },
+    {
+      "title_id": "CUSA03309",
+      "titulo": "Far Cry Primal",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 12090212352
+    },
+    {
+      "title_id": "CUSA14846",
+      "titulo": "FAR Lone Sails",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 1013252096
+    },
+    {
+      "title_id": "CUSA25359",
+      "titulo": "Farming Simulator 22",
+      "plataforma": "PS4",
+      "versao": "1.30",
+      "regiao": "Europe",
+      "tamanho": 21746810880
+    },
+    {
+      "title_id": "CUSA48562",
+      "titulo": "Fear The Spotlight",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 735969280
+    },
+    {
+      "title_id": "CUSA00382",
+      "titulo": "FEZ",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 224526336
+    },
+    {
+      "title_id": "CUSA17844",
+      "titulo": "Fight'N Rage",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "USA",
+      "tamanho": 149356544
+    },
+    {
+      "title_id": "CUSA33818",
+      "titulo": "FINAL FANTASY",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 651034624
+    },
+    {
+      "title_id": "CUSA33822",
+      "titulo": "FINAL FANTASY II",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 634978304
+    },
+    {
+      "title_id": "CUSA33826",
+      "titulo": "FINAL FANTASY III",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 775225344
+    },
+    {
+      "title_id": "CUSA33830",
+      "titulo": "FINAL FANTASY IV",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 769654784
+    },
+    {
+      "title_id": "CUSA08918",
+      "titulo": "FINAL FANTASY IX",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 4972019712
+    },
+    {
+      "title_id": "CUSA33834",
+      "titulo": "FINAL FANTASY V",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 717553664
+    },
+    {
+      "title_id": "CUSA33838",
+      "titulo": "FINAL FANTASY VI",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "Europe",
+      "tamanho": 1412104192
+    },
+    {
+      "title_id": "CUSA01875",
+      "titulo": "FINAL FANTASY VII",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 3120300032
+    },
+    {
+      "title_id": "CUSA07211",
+      "titulo": "FINAL FANTASY VII REMAKE",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 72475803648
+    },
+    {
+      "title_id": "CUSA08751",
+      "titulo": "FINAL FANTASY VIII",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 2186870784
+    },
+    {
+      "title_id": "CUSA01244",
+      "titulo": "FINAL FANTASY X X-2",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 32097239040
+    },
+    {
+      "title_id": "CUSA05532",
+      "titulo": "FINAL FANTASY XII THE ZODIAC AGE",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "USA",
+      "tamanho": 40688222208
+    },
+    {
+      "title_id": "CUSA01615",
+      "titulo": "FINAL FANTASY XV",
+      "plataforma": "PS4",
+      "versao": "1.29",
+      "regiao": "Europe",
+      "tamanho": 85835448320
+    },
+    {
+      "title_id": "CUSA04107",
+      "titulo": "Firewatch",
+      "plataforma": "PS4",
+      "versao": "1.08",
+      "regiao": "USA",
+      "tamanho": 1966080000
+    },
+    {
+      "title_id": "CUSA12781",
+      "titulo": "Fist of the North Star Lost Paradise",
+      "plataforma": "PS4",
+      "versao": "1.09",
+      "regiao": "Europe",
+      "tamanho": 36301635584
+    },
+    {
+      "title_id": "CUSA16870",
+      "titulo": "Five Nights at Freddy's",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 306249728
+    },
+    {
+      "title_id": "CUSA17980",
+      "titulo": "Five Nights at Freddy's 2",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 373555200
+    },
+    {
+      "title_id": "CUSA17981",
+      "titulo": "Five Nights at Freddy's 3",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 264241152
+    },
+    {
+      "title_id": "CUSA17982",
+      "titulo": "Five Nights at Freddy's 4",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 659881984
+    },
+    {
+      "title_id": "CUSA45094",
+      "titulo": "Five Nights at Freddy's Into the Pit",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 1414332416
+    },
+    {
+      "title_id": "CUSA17983",
+      "titulo": "Five Nights at Freddy's Sister Location",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 937885696
+    },
+    {
+      "title_id": "CUSA07843",
+      "titulo": "FlatOut 4 Total Insanity",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 6787104768
+    },
+    {
+      "title_id": "CUSA11980",
+      "titulo": "Floor Kids",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 612958208
+    },
+    {
+      "title_id": "CUSA00180",
+      "titulo": "flOw",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 202833920
+    },
+    {
+      "title_id": "CUSA00092",
+      "titulo": "Flower",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 595656704
+    },
+    {
+      "title_id": "CUSA12956",
+      "titulo": "For The King",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 693174272
+    },
+    {
+      "title_id": "CUSA09491",
+      "titulo": "Frantics",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 1416953856
+    },
+    {
+      "title_id": "CUSA15690",
+      "titulo": "Frostpunk",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 3628728320
+    },
+    {
+      "title_id": "CUSA04917",
+      "titulo": "Furi",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 1752891392
+    },
+    {
+      "title_id": "CUSA04865",
+      "titulo": "Gang Beasts",
+      "plataforma": "PS4",
+      "versao": "1.18",
+      "regiao": "Europe",
+      "tamanho": 1158414336
+    },
+    {
+      "title_id": "CUSA11456",
+      "titulo": "Ghost of Tsushima",
+      "plataforma": "PS4",
+      "versao": "2.18",
+      "regiao": "USA",
+      "tamanho": 39402405888
+    },
+    {
+      "title_id": "CUSA27030",
+      "titulo": "Ghostbusters Spirits Unleashed",
+      "plataforma": "PS4",
+      "versao": "1.23",
+      "regiao": "USA",
+      "tamanho": 14438432768
+    },
+    {
+      "title_id": "CUSA15558",
+      "titulo": "Ghostbusters The Video Game",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "Europe",
+      "tamanho": 5421137920
+    },
+    {
+      "title_id": "CUSA24170",
+      "titulo": "Ghostrunner",
+      "plataforma": "PS4",
+      "versao": "1.14",
+      "regiao": "USA",
+      "tamanho": 14752940032
+    },
+    {
+      "title_id": "CUSA06712",
+      "titulo": "Goat Simulator",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 1050148864
+    },
+    {
+      "title_id": "CUSA46679",
+      "titulo": "Goat Simulator 3",
+      "plataforma": "PS4",
+      "versao": "1.10",
+      "regiao": "USA",
+      "tamanho": 6819807232
+    },
+    {
+      "title_id": "CUSA07410",
+      "titulo": "God of War",
+      "plataforma": "PS4",
+      "versao": "1.35",
+      "regiao": "Europe",
+      "tamanho": 38131335168
+    },
+    {
+      "title_id": "CUSA01623",
+      "titulo": "God of War III",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 21890531328
+    },
+    {
+      "title_id": "CUSA34384",
+      "titulo": "God of War Ragnarök",
+      "plataforma": "PS4",
+      "versao": "6.05",
+      "regiao": "USA",
+      "tamanho": 98290368512
+    },
+    {
+      "title_id": "CUSA19050",
+      "titulo": "Going Under",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 794230784
+    },
+    {
+      "title_id": "CUSA27458",
+      "titulo": "Golf Club Wasteland",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 823328768
+    },
+    {
+      "title_id": "CUSA01223",
+      "titulo": "Gone Home",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 2040987648
+    },
+    {
+      "title_id": "CUSA11628",
+      "titulo": "GoNNER",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 226099200
+    },
+    {
+      "title_id": "CUSA23371",
+      "titulo": "GONNER2",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "USA",
+      "tamanho": 292028416
+    },
+    {
+      "title_id": "CUSA24767",
+      "titulo": "Gran Turismo 7 · EU · 1.55",
+      "plataforma": "PS4",
+      "versao": "1.55",
+      "regiao": "Europe",
+      "tamanho": 108992856064
+    },
+    {
+      "title_id": "CUSA24769",
+      "titulo": "Gran Turismo 7 · US · 1.34",
+      "plataforma": "PS4",
+      "versao": "1.34",
+      "regiao": "USA",
+      "tamanho": 122750959616
+    },
+    {
+      "title_id": "CUSA02168",
+      "titulo": "Gran Turismo SPORT",
+      "plataforma": "PS4",
+      "versao": "1.69",
+      "regiao": "Europe",
+      "tamanho": 109600440320
+    },
+    {
+      "title_id": "CUSA00411",
+      "titulo": "Grand Theft Auto V · EU · 1.27 · SP",
+      "plataforma": "PS4",
+      "versao": "1.27",
+      "regiao": "Europe",
+      "tamanho": 49896161280
+    },
+    {
+      "title_id": "CUSA00419",
+      "titulo": "Grand Theft Auto V · US · 1.52",
+      "plataforma": "PS4",
+      "versao": "1.52",
+      "regiao": "USA",
+      "tamanho": 93187211264
+    },
+    {
+      "title_id": "CUSA01113",
+      "titulo": "Gravity Rush",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 9872736256
+    },
+    {
+      "title_id": "CUSA04943",
+      "titulo": "GRAVITY RUSH 2",
+      "plataforma": "PS4",
+      "versao": "1.11",
+      "regiao": "Europe",
+      "tamanho": 18208522240
+    },
+    {
+      "title_id": "CUSA28261",
+      "titulo": "GRID Legends",
+      "plataforma": "PS4",
+      "versao": "6.01",
+      "regiao": "USA",
+      "tamanho": 38628098048
+    },
+    {
+      "title_id": "CUSA01858",
+      "titulo": "Grim Fandango",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "Europe",
+      "tamanho": 3710189568
+    },
+    {
+      "title_id": "CUSA16703",
+      "titulo": "GRIS",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 3019833344
+    },
+    {
+      "title_id": "CUSA42556",
+      "titulo": "Grounded",
+      "plataforma": "PS4",
+      "versao": "1.14",
+      "regiao": "USA",
+      "tamanho": 4947771392
+    },
+    {
+      "title_id": "CUSA02904",
+      "titulo": "Grow Home",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 523042816
+    },
+    {
+      "title_id": "CUSA00319",
+      "titulo": "Guacamelee!",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 769261568
+    },
+    {
+      "title_id": "CUSA07098",
+      "titulo": "Guacamelee! 2",
+      "plataforma": "PS4",
+      "versao": "1.04",
+      "regiao": "USA",
+      "tamanho": 2237202432
+    },
+    {
+      "title_id": "CUSA25325",
+      "titulo": "Guilty Gear -Strive-",
+      "plataforma": "PS4",
+      "versao": "1.45",
+      "regiao": "Europe",
+      "tamanho": 17502371840
+    },
+    {
+      "title_id": "CUSA27387",
+      "titulo": "Hades",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "USA",
+      "tamanho": 7986937856
+    },
+    {
+      "title_id": "CUSA28813",
+      "titulo": "Heavenly Bodies",
+      "plataforma": "PS4",
+      "versao": "1.14",
+      "regiao": "USA",
+      "tamanho": 1640824832
+    },
+    {
+      "title_id": "CUSA02356",
+      "titulo": "HEAVY RAIN",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 29989994496
+    },
+    {
+      "title_id": "CUSA07527",
+      "titulo": "Hellblade Senua's Sacrifice",
+      "plataforma": "PS4",
+      "versao": "1.03",
+      "regiao": "Europe",
+      "tamanho": 12271484928
+    },
+    {
+      "title_id": "CUSA02974",
+      "titulo": "Helldivers",
+      "plataforma": "PS4",
+      "versao": "7.04",
+      "regiao": "Europe",
+      "tamanho": 5511118848
+    },
+    {
+      "title_id": "CUSA10960",
+      "titulo": "Hello Neighbor",
+      "plataforma": "PS4",
+      "versao": "1.00",
+      "regiao": "Europe",
+      "tamanho": 1976500224
+    },
+    {
+      "title_id": "CUSA33399",
+      "titulo": "Hello Neighbor 2",
+      "plataforma": "PS4",
+      "versao": "1.06",
+      "regiao": "Europe",
+      "tamanho": 5240520704
+    },
+    {
+      "title_id": "CUSA13970",
+      "titulo": "Hello Neighbor Hide And Seek",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "Europe",
+      "tamanho": 1264779264
+    },
+    {
+      "title_id": "CUSA42391",
+      "titulo": "High on Life",
+      "plataforma": "PS4",
+      "versao": "1.11",
+      "regiao": "Europe",
+      "tamanho": 29239869440
+    },
+    {
+      "title_id": "CUSA18201",
+      "titulo": "HITMAN 3",
+      "plataforma": "PS4",
+      "versao": "1.13",
+      "regiao": "USA",
+      "tamanho": 73186082816
+    },
+    {
+      "title_id": "CUSA12650",
+      "titulo": "Hitman Absolution",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 27682275328
+    },
+    {
+      "title_id": "CUSA13612",
+      "titulo": "Hitman Blood Money",
+      "plataforma": "PS4",
+      "versao": "1.02",
+      "regiao": "USA",
+      "tamanho": 4064149504
+    },
+    {
+      "title_id": "CUSA04126",
+      "titulo": "Hitman GO",
+      "plataforma": "PS4",
+      "versao": "1.01",
+      "regiao": "USA",
+      "tamanho": 523108352
+    },
+    {
+      "title_id": "CUSA12824",
+      "titulo": "Hogwarts Legacy",
+      "plataforma": "PS4",
+      "versao": "1.05",
+      "regiao": "USA",
+      "tamanho": 24797315072
+    },
+    {
+      "title_id": "CUSA05984",
+      "titulo": "Nine Parchments PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA06928",
+      "titulo": "NBA 2KVR Experience PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA06877",
+      "titulo": "MX vs ATV All Out PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA18795",
+      "titulo": "Skater XL PS4",
+      "plataforma": "PS4",
+      "versao": "1.15"
+    },
+    {
+      "title_id": "CUSA39420",
+      "titulo": "Hollow Knight Silksong PS4",
+      "plataforma": "PS4",
+      "versao": "1.11"
+    },
+    {
+      "title_id": "CUSA50616",
+      "titulo": "ASTROSMASH PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA45390",
+      "titulo": "House PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA55114",
+      "titulo": "House 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA29680",
+      "titulo": "Hobo Tough Life PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA18599",
+      "titulo": "Epic Dumpster Bear 2 He Who Bears Wins PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA02892",
+      "titulo": "Action Henk PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA09049",
+      "titulo": "LUNAR STONE ORIGIN OF BLOOD PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA18253",
+      "titulo": "Ground Zero Texas Nuclear Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA09274",
+      "titulo": "PixelJunk VR Dead Hungry PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA58969",
+      "titulo": "Croc 2 Kingdom of the Gobbos PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA23827",
+      "titulo": "Call of Duty Black Ops 6 PS4",
+      "plataforma": "PS4",
+      "versao": "1.58"
+    },
+    {
+      "title_id": "CUSA09412",
+      "titulo": "Dark Legion PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA53574",
+      "titulo": "Bendy Lone Wolf PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA41456",
+      "titulo": "That Time I Got Reincarnated as a Slime ISEKAI Chronicles PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA15739",
+      "titulo": "Telefrag VR PS4",
+      "plataforma": "PS4",
+      "versao": "1.11"
+    },
+    {
+      "title_id": "CUSA17421",
+      "titulo": "Fujii A Magical Gardening Adventure PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA14845",
+      "titulo": "Darkness Rollercoaster Ultimate Shooter Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.77"
+    },
+    {
+      "title_id": "CUSA11492",
+      "titulo": "Detached PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA09874",
+      "titulo": "Football Nation VR Tournament 2018 PS4",
+      "plataforma": "PS4",
+      "versao": "1.14"
+    },
+    {
+      "title_id": "CUSA12741",
+      "titulo": "Eden Tomorrow PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA16362",
+      "titulo": "The Rabbit Hole PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA31615",
+      "titulo": "Super Bullet Break PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA17678",
+      "titulo": "Yu-Gi-Oh! Legacy of the Duelist Link Evolution PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA51684",
+      "titulo": "My Name is Mayo Remayo PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA20678",
+      "titulo": "Laid Back Camp Virtual Fumoto Campsite PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA20677",
+      "titulo": "Laid Back Camp Virtual Lake Motosu PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA59650",
+      "titulo": "Mega Man X Command Mission PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA43209",
+      "titulo": "Goodbye Volcano High PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA34949",
+      "titulo": "Unusual Findings PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA26218",
+      "titulo": "Baobabs Mausoleum Grindhouse Edition – Country of Woods and Creepy Tales PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA29629",
+      "titulo": "Castle on the Coast PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA31225",
+      "titulo": "Whiskey Mafia Leo’s Family PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA53327",
+      "titulo": "Kawaii Puzzle Quest PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA11546",
+      "titulo": "Electronauts PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA29316",
+      "titulo": "House Flipper VR PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA30204",
+      "titulo": "Don’t Be Afraid PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA30679",
+      "titulo": "Antarctica 88 PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA50059",
+      "titulo": "Gimmick! 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA06529",
+      "titulo": "Tethered PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA57112",
+      "titulo": "Raptor Evolution: Complete Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA15302",
+      "titulo": "I’m Hungry PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA48884",
+      "titulo": "Roboquest PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA16509",
+      "titulo": "Apocalypse Rider PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA23661",
+      "titulo": "Brain Beats PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA29261",
+      "titulo": "Wraith The Oblivion Afterlife PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA56821",
+      "titulo": "Who’s at the Door PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA17093",
+      "titulo": "Hatsune Miku VR PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA58609",
+      "titulo": "TCG Card Shop Simulator PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA34113",
+      "titulo": "R GEAR PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA24380",
+      "titulo": "Darius Extra Version PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA53994",
+      "titulo": "Stasis PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA58400",
+      "titulo": "Dracamar PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA05208",
+      "titulo": "RollerCoaster Dreams PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA13707",
+      "titulo": "Legends of Catalonia The Land of Barcelona PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA00552",
+      "titulo": "The Last of Us Remastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.11"
+    },
+    {
+      "title_id": "CUSA17576",
+      "titulo": "Spirit of the North PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA43438",
+      "titulo": "Have a Nice Death PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA00004",
+      "titulo": "Infamous Second Son PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA58757",
+      "titulo": "Graveyard Keeper II PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA29952",
+      "titulo": "Totally Accurate Battle Simulator PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA52463",
+      "titulo": "Deltarune Chapter 1-5 PS4",
+      "plataforma": "PS4",
+      "versao": "1.12"
+    },
+    {
+      "title_id": "CUSA49211",
+      "titulo": "WILD ARMS 4 PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA43027",
+      "titulo": "SaGa Emerald Beyond PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA48704",
+      "titulo": "Lollipop Chainsaw Repop PS4",
+      "plataforma": "PS4",
+      "versao": "1.09"
+    },
+    {
+      "title_id": "CUSA58713",
+      "titulo": "POPPY PLAYTIME CHAPTER 5 PS4",
+      "plataforma": "PS4",
+      "versao": "2.00"
+    },
+    {
+      "title_id": "CUSA31967",
+      "titulo": "Syphon Filter PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA05868",
+      "titulo": "Rez Infinite PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA26789",
+      "titulo": "Beach Buggy Racing 2 Island Adventure PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA11340",
+      "titulo": "Hajwala PS4",
+      "plataforma": "PS4",
+      "versao": "2.08"
+    },
+    {
+      "title_id": "CUSA48662",
+      "titulo": "Thank Goodness Youre Here",
+      "plataforma": "PS4",
+      "versao": "1.61"
+    },
+    {
+      "title_id": "CUSA14030",
+      "titulo": "Marvels Avengers PS4",
+      "plataforma": "PS4",
+      "versao": "1.79"
+    },
+    {
+      "title_id": "CUSA43772",
+      "titulo": "The Mortuary Assistant PS4",
+      "plataforma": "PS4",
+      "versao": "1.08"
+    },
+    {
+      "title_id": "CUSA13323",
+      "titulo": "Ghost of Tsushima Directors Cut PS4",
+      "plataforma": "PS4",
+      "versao": "2.24"
+    },
+    {
+      "title_id": "CUSA48576",
+      "titulo": "WWE 2K25 PS4",
+      "plataforma": "PS4",
+      "versao": "1.28"
+    },
+    {
+      "title_id": "CUSA44357",
+      "titulo": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles 2 Deluxe Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.40"
+    },
+    {
+      "title_id": "CUSA50617",
+      "titulo": "Elden Ring Nightreign PS4",
+      "plataforma": "PS4",
+      "versao": "1.22"
+    },
+    {
+      "title_id": "CUSA00265",
+      "titulo": "Minecraft PS4",
+      "plataforma": "PS4",
+      "versao": "3.43"
+    },
+    {
+      "title_id": "CUSA55889",
+      "titulo": "Legacy of Kain Defiance Remastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA33252",
+      "titulo": "Absolute Tactics Daughters of Mercy PS4",
+      "plataforma": "PS4",
+      "versao": "2.00"
+    },
+    {
+      "title_id": "CUSA05332",
+      "titulo": "Batman The Telltale Series PS4",
+      "plataforma": "PS4",
+      "versao": "1.08"
+    },
+    {
+      "title_id": "CUSA43895",
+      "titulo": "SaGa Frontier 2 Remastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA18723",
+      "titulo": "Elden Ring PS4",
+      "plataforma": "PS4",
+      "versao": "1.24"
+    },
+    {
+      "title_id": "CUSA12824",
+      "titulo": "Hogwarts Legacy PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA44488",
+      "titulo": "Greyhill Incident PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA01338",
+      "titulo": "Project CARS Complete Edition PS4",
+      "plataforma": "PS4",
+      "versao": "10.00"
+    },
+    {
+      "title_id": "CUSA40667",
+      "titulo": "Wolcen Lords of Mayhem PS4",
+      "plataforma": "PS4",
+      "versao": "1.28"
+    },
+    {
+      "title_id": "CUSA55785",
+      "titulo": "Brokenlore DONT WATCH PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA52773",
+      "titulo": "Tomb Raider Anniversary PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA33878",
+      "titulo": "Resident Evil 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA33700",
+      "titulo": "The Grinch Christmas Adventures PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA59567",
+      "titulo": "Onimusha Dawn of Dreams PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA01670",
+      "titulo": "Teslagrad PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA06561",
+      "titulo": "Keep Talking and Nobody Explodes PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA32803",
+      "titulo": "Granblue Fantasy Relink Digital Deluxe Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.32"
+    },
+    {
+      "title_id": "CUSA36847",
+      "titulo": "Lies of P PS4",
+      "plataforma": "PS4",
+      "versao": "1.12"
+    },
+    {
+      "title_id": "CUSA52342",
+      "titulo": "EA SPORTS FC 26",
+      "plataforma": "PS4",
+      "versao": "1.29"
+    },
+    {
+      "title_id": "CUSA24364",
+      "titulo": "MultiVersus PS4",
+      "plataforma": "PS4",
+      "versao": "1.26"
+    },
+    {
+      "title_id": "CUSA42649",
+      "titulo": "Disney Epic Mickey Rebrushed PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA01176",
+      "titulo": "Lego Dimensions PS4",
+      "plataforma": "PS4",
+      "versao": "1.24"
+    },
+    {
+      "title_id": "CUSA13248",
+      "titulo": "Ancestors The Humankind Odyssey PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA16275",
+      "titulo": "Blasphemous PS4",
+      "plataforma": "PS4",
+      "versao": "1.08"
+    },
+    {
+      "title_id": "CUSA00486",
+      "titulo": "Hotline Miami PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA01047",
+      "titulo": "Ratchet & Clank PS4",
+      "plataforma": "PS4",
+      "versao": "1.09"
+    },
+    {
+      "title_id": "CUSA08366",
+      "titulo": "Titan Quest PS4",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA18797",
+      "titulo": "Minecraft Dungeons Ultimate Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.29"
+    },
+    {
+      "title_id": "CUSA14836",
+      "titulo": "Catherine Full Body Digital Deluxe Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA10070",
+      "titulo": "Carly and the Reaperman PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA16041",
+      "titulo": "UTAWARERUMONO ZAN PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA04318",
+      "titulo": "The Playroom VR PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA49771",
+      "titulo": "Blood Omen 2 Legacy of Kain PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA49771",
+      "titulo": "Blood Omen Legacy of Kain PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA33096",
+      "titulo": "Kizuna AI Touch the Beat PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA42759",
+      "titulo": "MediEvil PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA52717",
+      "titulo": "Deus Ex The ConspiracyDeus Ex The Conspiracy PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA59219",
+      "titulo": "Thornkin PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA13522",
+      "titulo": "Drone Striker PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA59042",
+      "titulo": "Mega Shoot PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA11101",
+      "titulo": "Space Hulk Tactics PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA53477",
+      "titulo": "OCTOPATH TRAVELER 0 PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA14219",
+      "titulo": "Chocobos Mystery Dungeon EVERY BUDDY PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA31498",
+      "titulo": "Street Fighter 6 PS4",
+      "plataforma": "PS4",
+      "versao": "1.31"
+    },
+    {
+      "title_id": "CUSA42383",
+      "titulo": "Punch Club 2 Fast Forward PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA05842",
+      "titulo": "Carnival Games VR PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA16163",
+      "titulo": "Bayonetta PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA09085",
+      "titulo": "Blue Reflection PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA25336",
+      "titulo": "Blue Reflection Second Light PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA14209",
+      "titulo": "EA Sports UFC 4 PS4",
+      "plataforma": "PS4",
+      "versao": "28.00"
+    },
+    {
+      "title_id": "CUSA11716",
+      "titulo": "Million Arthur Arcana Blood PS4",
+      "plataforma": "PS4",
+      "versao": "1.21"
+    },
+    {
+      "title_id": "CUSA00018",
+      "titulo": "Call of Duty Ghosts PS4",
+      "plataforma": "PS4",
+      "versao": "1.21"
+    },
+    {
+      "title_id": "CUSA18182",
+      "titulo": "NHL 21 PS4",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA01761",
+      "titulo": "PAYDAY 2 Crimewave Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.52"
+    },
+    {
+      "title_id": "CUSA25430",
+      "titulo": "The Dark Pictures Anthology House of Ashes PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA31495",
+      "titulo": "The Dark Pictures Anthology The Devil in Me PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA00419",
+      "titulo": "GTA 5 PS4",
+      "plataforma": "PS4",
+      "versao": "1.57"
+    },
+    {
+      "title_id": "CUSA36274",
+      "titulo": "Octopath Traveler II PS4",
+      "plataforma": "PS4",
+      "versao": "1.11"
+    },
+    {
+      "title_id": "CUSA13933",
+      "titulo": "The Dark Pictures Anthology Man of Medan PS4",
+      "plataforma": "PS4",
+      "versao": "1.20"
+    },
+    {
+      "title_id": "CUSA11512",
+      "titulo": "Phoenix Wright Ace Attorney Trilogy PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA10326",
+      "titulo": "Far Cry 3 Classic Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA07225",
+      "titulo": "Bravo Team VR PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA32284",
+      "titulo": "Witch on The Holy Night PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA30313",
+      "titulo": "Autobahn Police Simulator 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.12"
+    },
+    {
+      "title_id": "CUSA13507",
+      "titulo": "Lethal League Blaze PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA11156",
+      "titulo": "The Disappearing of Gensokyo PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA18653",
+      "titulo": "Hunting Simulator 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA43942",
+      "titulo": "MLB The Show 24 PS4",
+      "plataforma": "PS4",
+      "versao": "1.21"
+    },
+    {
+      "title_id": "CUSA41305",
+      "titulo": "Metal Gear Solid 3 Snake Eater Master Collection Version PS4",
+      "plataforma": "PS4",
+      "versao": "2.00"
+    },
+    {
+      "title_id": "CUSA52727",
+      "titulo": "Sandspeed Camel Racing PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA49726",
+      "titulo": "Mortisomem PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA25391",
+      "titulo": "MEGALAN 11 PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA23515",
+      "titulo": "I, AI PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA32036",
+      "titulo": "Hillbilly Doomsday PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA49898",
+      "titulo": "Farlands Journey PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA50586",
+      "titulo": "Buildest PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA20227",
+      "titulo": "Chorus PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA35021",
+      "titulo": "Pathfinder Wrath of the Righteous PS4",
+      "plataforma": "PS4",
+      "versao": "2.13"
+    },
+    {
+      "title_id": "CUSA12982",
+      "titulo": "MediEvil PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA02962",
+      "titulo": "Fallout 4 Game of The Year Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.43"
+    },
+    {
+      "title_id": "CUSA14566",
+      "titulo": "PC Building Simulator PS4",
+      "plataforma": "PS4",
+      "versao": "1.50"
+    },
+    {
+      "title_id": "CUSA02389",
+      "titulo": "Assassins Creed Syndicate PS4",
+      "plataforma": "PS4",
+      "versao": "1.54"
+    },
+    {
+      "title_id": "CUSA13689",
+      "titulo": "The Outer Worlds PS4",
+      "plataforma": "PS4",
+      "versao": "1.08"
+    },
+    {
+      "title_id": "CUSA07384",
+      "titulo": "Wolfenstein 2 The New Colossus PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA33609",
+      "titulo": "WRC Generations The FIA WRC Official Game PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA12641",
+      "titulo": "Warriors Orochi 4 Ultimate PS4",
+      "plataforma": "PS4",
+      "versao": "1.09"
+    },
+    {
+      "title_id": "CUSA26271",
+      "titulo": "Capcom Arcade Stadium PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA05033",
+      "titulo": "Sword Art Online Hollow Realization PS4",
+      "plataforma": "PS4",
+      "versao": "3.20"
+    },
+    {
+      "title_id": "CUSA05228",
+      "titulo": "Jazzpunk Directorzs Cut PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA56663",
+      "titulo": "Cat From Hell 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA54365",
+      "titulo": "Cat From Hell PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA40528",
+      "titulo": "Dark Light PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA52187",
+      "titulo": "Gal Guardians Servants of the Dark PS4",
+      "plataforma": "PS4",
+      "versao": "1.50"
+    },
+    {
+      "title_id": "CUSA24041",
+      "titulo": "Call of Duty Vanguard PS4",
+      "plataforma": "PS4",
+      "versao": "1.26"
+    },
+    {
+      "title_id": "CUSA02703",
+      "titulo": "Mad Max PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA19187",
+      "titulo": "The Catch Carp & Coarse PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA20495",
+      "titulo": "Edge of Eternity PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA03291",
+      "titulo": "Dead Island Definitive Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA23185",
+      "titulo": "Biped PS4",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA17589",
+      "titulo": "Yo kai Watch 4++ PS4",
+      "plataforma": "PS4",
+      "versao": "1.50"
+    },
+    {
+      "title_id": "CUSA23853",
+      "titulo": "ANNO Mutationem Collectors Edition PS4",
+      "plataforma": "PS4",
+      "versao": "12.10"
+    },
+    {
+      "title_id": "CUSA01967",
+      "titulo": "Horizon Zero Dawn Complete Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.54"
+    },
+    {
+      "title_id": "CUSA49405",
+      "titulo": "The Exit 8 PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA50360",
+      "titulo": "Poppy Playtime Chapter 4 PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA48310",
+      "titulo": "Poppy Playtime Chapter 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA47693",
+      "titulo": "Poppy Playtime Chapter 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA01317",
+      "titulo": "Monopoly Family Fun Pack PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA26330",
+      "titulo": "Monopoly Madness PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA58072",
+      "titulo": "Bluey’s Quest for The Gold Pen PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA32246",
+      "titulo": "VALKYRIE PROFILE LENNETH PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA00731",
+      "titulo": "The Legend of Korra PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA15010",
+      "titulo": "Call Of Duty Black Ops Cold War PS4",
+      "plataforma": "PS4",
+      "versao": "1.41"
+    },
+    {
+      "title_id": "CUSA05841",
+      "titulo": "RockN Racing Off Road DX PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA05840",
+      "titulo": "Grand Prix Rock’N Racing PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA53312",
+      "titulo": "Little Kitty Big City PS4",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA03534",
+      "titulo": "Orc Slayer PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA03587",
+      "titulo": "Fat City PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA56817",
+      "titulo": "Ariana and the Elder Codex PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA03320",
+      "titulo": "Nubla Anniversary Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA48053",
+      "titulo": "Iron Meat PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA03486",
+      "titulo": "5 Star Wrestling ReGenesis PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA41240",
+      "titulo": "Gal Guardians Demon Purge PS4",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA02990",
+      "titulo": "LEVEL 22 PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA02897",
+      "titulo": "Perfect Universe PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA26947",
+      "titulo": "Besiege PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA28411",
+      "titulo": "Virtual Surfing PS4",
+      "plataforma": "PS4",
+      "versao": "2.02"
+    },
+    {
+      "title_id": "CUSA02896",
+      "titulo": "Super Rude Bear Resurrection PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA02889",
+      "titulo": "Commander Cherrys Puzzled Journey PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA02824",
+      "titulo": "Funk of Titans PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA32398",
+      "titulo": "Might & Magic Clash of Heroes Definitive Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA12003",
+      "titulo": "Realms of Arkania Star Trail PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA11379",
+      "titulo": "Mortal Kombat 11 Ultimate PS4",
+      "plataforma": "PS4",
+      "versao": "1.30"
+    },
+    {
+      "title_id": "CUSA00900",
+      "titulo": "Bloodborne PS4",
+      "plataforma": "PS4",
+      "versao": "1.09"
+    },
+    {
+      "title_id": "CUSA24801",
+      "titulo": "Life Is Strange True Colors PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA25443",
+      "titulo": "Retrace Memories of Death PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA25416",
+      "titulo": "Ninja JaJaMaru Collection PS4",
+      "plataforma": "PS4",
+      "versao": "2.01"
+    },
+    {
+      "title_id": "CUSA26423",
+      "titulo": "Cant Drive This PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA02483",
+      "titulo": "Cosmophony PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA02473",
+      "titulo": "Spider Rite of The Shrouded Moon PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA02528",
+      "titulo": "LOST ORBIT Terminal Velocity PS4",
+      "plataforma": "PS4",
+      "versao": "2.00"
+    },
+    {
+      "title_id": "CUSA02765",
+      "titulo": "REPLAY VHS is Not Dead PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA05933",
+      "titulo": "Kingdom Hearts HD 1.5 & 2.5 Remix PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA37522",
+      "titulo": "Persona 3 Reload Digital Premium Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.08"
+    },
+    {
+      "title_id": "CUSA00470",
+      "titulo": "Journey PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA00575",
+      "titulo": "Infamous First Light PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA31684",
+      "titulo": "Little Noah Scion of Paradise",
+      "plataforma": "PS4",
+      "versao": "1.40"
+    },
+    {
+      "title_id": "CUSA41712",
+      "titulo": "Soulstice PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA43663",
+      "titulo": "The Dragoness Command of The Flame PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA52195",
+      "titulo": "PAW Patrol Rescue Wheels Championship PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA43879",
+      "titulo": "River City Rival Showdown PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA47540",
+      "titulo": "The Smurfs Village Party PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA16799",
+      "titulo": "Return of The Obra Dinn PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA49329",
+      "titulo": "FATE Reawakened PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA54933",
+      "titulo": "Croc Legend of The Gobbos Platinum Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA6929",
+      "titulo": "Lucy Dreaming PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA07524",
+      "titulo": "Darknet PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA36289",
+      "titulo": "All-In-One Sports VR PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA01775",
+      "titulo": "Toto Temple Deluxe PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA43665",
+      "titulo": "Turok 3 Shadow of Oblivion Remastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA16602",
+      "titulo": "Super Meat Boy Forever PS4",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA43658",
+      "titulo": "Star Wars Episode I Jedi Power Battles PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA14650",
+      "titulo": "The Ascent PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA31517",
+      "titulo": "Marble It Up! Ultra",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA06983",
+      "titulo": "Megaton Rainfall PS4",
+      "plataforma": "PS4",
+      "versao": "1.09"
+    },
+    {
+      "title_id": "CUSA11071",
+      "titulo": "Adventure Time Pirates of the Enchiridion PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA01265",
+      "titulo": "Viking Squad PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA13339",
+      "titulo": "Wasteland 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.26"
+    },
+    {
+      "title_id": "CUSA09249",
+      "titulo": "Call of Duty Modern Warfare 2 Campaign Remastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA52139",
+      "titulo": "Islets PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA27189",
+      "titulo": "Koh Lanta PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA28698",
+      "titulo": "Disney Dreamlight Valley PS4",
+      "plataforma": "PS4",
+      "versao": "21.00"
+    },
+    {
+      "title_id": "CUSA50171",
+      "titulo": "Needy Streamer Overload PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA06543",
+      "titulo": "De-formers PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA06586",
+      "titulo": "DYNASTY WARRIORS Godseekers PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA49956",
+      "titulo": "Alone In The Dark 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA46876",
+      "titulo": "Poppy Playtime Chapter 1 PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA52130",
+      "titulo": "Despelote PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA50981",
+      "titulo": "Beyond The Ice Palace 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA19066",
+      "titulo": "Banner of The Maid PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA43295",
+      "titulo": "Rugby 25 PS4",
+      "plataforma": "PS4",
+      "versao": "1.52"
+    },
+    {
+      "title_id": "CUSA50160",
+      "titulo": "Captain Blood PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA55656",
+      "titulo": "Wizordum PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA54714",
+      "titulo": "Yakuza Kiwami 3 & Dark Ties Deluxe Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.13"
+    },
+    {
+      "title_id": "CUSA41350",
+      "titulo": "Disney•Pixar WALL-E PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA12555",
+      "titulo": "Dying Light 2 Stay Human PS4",
+      "plataforma": "PS4",
+      "versao": "1.88"
+    },
+    {
+      "title_id": "CUSA06098",
+      "titulo": "Hasbro Family Fun Pack Conquest Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA03312",
+      "titulo": "Hasbro Family Fun Pack PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA09919",
+      "titulo": "Outer Wilds PS4",
+      "plataforma": "PS4",
+      "versao": "1.15"
+    },
+    {
+      "title_id": "CUSA23228",
+      "titulo": "Supraland PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA55907",
+      "titulo": "Calamity Angels Special Delivery PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA14657",
+      "titulo": "Dark Devotion PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA42689",
+      "titulo": "Commandos Origins Deluxe Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA52146",
+      "titulo": "Double Dragon Revive Deluxe Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA51878",
+      "titulo": "System Shock 2 25th Anniversary Remaster PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA51078",
+      "titulo": "WARRIORS Abyss PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA02974",
+      "titulo": "Helldivers Super Earth Ultimate Edition PS4",
+      "plataforma": "PS4",
+      "versao": "7.04"
+    },
+    {
+      "title_id": "CUSA05049",
+      "titulo": "Song of The Deep PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA11065",
+      "titulo": "Trover Saves The Universe PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA16485",
+      "titulo": "Garfield Kart Furious Racing PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA08921",
+      "titulo": "Dont Bite Me Bro PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA28732",
+      "titulo": "Sid Meiers Civilization VII Founders Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.16"
+    },
+    {
+      "title_id": "CUSA51533",
+      "titulo": "The Legend of Heroes Trails beyond The Horizon Ultimate Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA13367",
+      "titulo": "Asterix and Obelix XXL 2 Roman Rumble in Las Vegum PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA16983",
+      "titulo": "Asterix & Obelix XXL 3 The Crystal Menhir PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA19541",
+      "titulo": "Asterix & Obelix XXL Romastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA34526",
+      "titulo": "Asterix & Obelix XXXL The Ram From Hibernia PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA23755",
+      "titulo": "Asterix & Obelix Slap Them All PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA05158",
+      "titulo": "Skylanders Imaginators PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA02180",
+      "titulo": "Skylanders SuperChargers PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA44547",
+      "titulo": "Ib PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA12878",
+      "titulo": "Beat Saber PS4",
+      "plataforma": "PS4",
+      "versao": "2.04"
+    },
+    {
+      "title_id": "CUSA08154",
+      "titulo": "Tropico 6 PS4",
+      "plataforma": "PS4",
+      "versao": "23.02"
+    },
+    {
+      "title_id": "CUSA46034",
+      "titulo": "Darkest Dungeon 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.17"
+    },
+    {
+      "title_id": "CUSA49432",
+      "titulo": "Easy Red 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.18"
+    },
+    {
+      "title_id": "CUSA46747",
+      "titulo": "Marvel vs Capcom Fighting Collection Arcade Classics PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA04227",
+      "titulo": "Marvel Ultimate Alliance 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA30835",
+      "titulo": "Sam & Max Beyond Time and Space PS4",
+      "plataforma": "PS4",
+      "versao": "2.00"
+    },
+    {
+      "title_id": "CUSA06782",
+      "titulo": "ARK Survivor Edition PS4",
+      "plataforma": "PS4",
+      "versao": "2.99"
+    },
+    {
+      "title_id": "CUSA43623",
+      "titulo": "The Smurfs 2 The Prisoner of The Green Stone PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA26671",
+      "titulo": "The Smurfs Mission Vileaf PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA07997",
+      "titulo": "Street Fighter 30th Anniversary Collection PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA35187",
+      "titulo": "We Love Katamari REROLL + Royal Reverie PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA24205",
+      "titulo": "Katamari Damacy REROLL PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA04622",
+      "titulo": "Ultimate Marvel vs Capcom 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA10667",
+      "titulo": "Super Bomberman R PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA33086",
+      "titulo": "Super Bomberman R 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.31"
+    },
+    {
+      "title_id": "CUSA07671",
+      "titulo": "Wipeout Omega Collection PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA44431",
+      "titulo": "SNK VS Capcom SVC Chaos PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA25736",
+      "titulo": "Shaolin vs Wutang PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA53974",
+      "titulo": "LEGO Party PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA35016",
+      "titulo": "Sonic Racing CrossWorlds PS4",
+      "plataforma": "PS4",
+      "versao": "1.22"
+    },
+    {
+      "title_id": "CUSA44848",
+      "titulo": "Octopath Travele PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA25325",
+      "titulo": "Guilty Gear Strive PS4",
+      "plataforma": "PS4",
+      "versao": "1.51"
+    },
+    {
+      "title_id": "CUSA26347",
+      "titulo": "Green Hell PS4",
+      "plataforma": "PS4",
+      "versao": "1.14"
+    },
+    {
+      "title_id": "CUSA33843",
+      "titulo": "Yomawari Lost in the Dark PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA31210",
+      "titulo": "SBK22 PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA23625",
+      "titulo": "Rising Hell PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA53370",
+      "titulo": "Leila PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA32477",
+      "titulo": "The Legend of Dragoon PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA31991",
+      "titulo": "Lake PS4",
+      "plataforma": "PS4",
+      "versao": "1.17"
+    },
+    {
+      "title_id": "CUSA13594",
+      "titulo": "Tetris Effect Connected PS4",
+      "plataforma": "PS4",
+      "versao": "2.04"
+    },
+    {
+      "title_id": "CUSA00791",
+      "titulo": "N++ PS4",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA24366",
+      "titulo": "Puyo Puyo Tetris 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.32"
+    },
+    {
+      "title_id": "CUSA02036",
+      "titulo": "Twisted Metal Black PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA08580",
+      "titulo": "Ultimate Chicken Horse PS4",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA18879",
+      "titulo": "Kingdom Hearts Melody of Memory PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA13612",
+      "titulo": "Hitman Blood Money HD PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA53562",
+      "titulo": "Broken Sword Shadow of The Templars Reforged PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA18027",
+      "titulo": "Trailmakers PS4",
+      "plataforma": "PS4",
+      "versao": "2.23"
+    },
+    {
+      "title_id": "CUSA43228",
+      "titulo": "Like A Dragon Gaiden The Man Who Erased His Name PS4",
+      "plataforma": "PS4",
+      "versao": "1.22"
+    },
+    {
+      "title_id": "CUSA49813",
+      "titulo": "The Legend of Heroes Trails through Daybreak II PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA52673",
+      "titulo": "Fantasy Life i The Girl Who Steals Time Digital Deluxe Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.50"
+    },
+    {
+      "title_id": "CUSA07708",
+      "titulo": "Monster Hunter World Iceborne Master Edition PS4",
+      "plataforma": "PS4",
+      "versao": "15.23"
+    },
+    {
+      "title_id": "CUSA34582",
+      "titulo": "Wobbly Life PS4",
+      "plataforma": "PS4",
+      "versao": "1.22"
+    },
+    {
+      "title_id": "CUSA44586",
+      "titulo": "Under Night In Birth 2 SysCeles PS4",
+      "plataforma": "PS4",
+      "versao": "1.35"
+    },
+    {
+      "title_id": "CUSA10678",
+      "titulo": "Minecraft Story Mode Season Two The Telltale Series PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA47999",
+      "titulo": "Tsukihime A Piece of Blue Glass Moon PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA42880",
+      "titulo": "Little Nightmares III Deluxe Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA06409",
+      "titulo": "Minecraft Story Mode A Telltale Games Series The Complete Adventure PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA34224",
+      "titulo": "RWBY Arrowfell PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA50346",
+      "titulo": "NBA BOUNCE PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA42063",
+      "titulo": "Cat Quest 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.11"
+    },
+    {
+      "title_id": "CUSA51536",
+      "titulo": "Formula Legends PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA12356",
+      "titulo": "Knowledge is Power PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA15884",
+      "titulo": "Two Point Hospital PS4",
+      "plataforma": "PS4",
+      "versao": "1.15"
+    },
+    {
+      "title_id": "CUSA34254",
+      "titulo": "Rollerdrome PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA16209",
+      "titulo": "Risk of Rain 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.18"
+    },
+    {
+      "title_id": "CUSA19442",
+      "titulo": "Zengeon PS4",
+      "plataforma": "PS4",
+      "versao": "1.08"
+    },
+    {
+      "title_id": "CUSA33148",
+      "titulo": "Various Daylife PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA32304",
+      "titulo": "Dusk PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA14101",
+      "titulo": "Sea of Solitude PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA47781",
+      "titulo": "Funko Fusion PS4",
+      "plataforma": "PS4",
+      "versao": "2.63"
+    },
+    {
+      "title_id": "CUSA14409",
+      "titulo": "Castle Crashers Remastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA47498",
+      "titulo": "Balatro PS4",
+      "plataforma": "PS4",
+      "versao": "1.14"
+    },
+    {
+      "title_id": "CUSA00937",
+      "titulo": "Final Fantasy Type 0 HD Day One Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA33904",
+      "titulo": "Dino Crisis PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA43546",
+      "titulo": "Monster Hunter Stories 2 Wings of Ruin",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA45554",
+      "titulo": "MediEvil II PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA49799",
+      "titulo": "Onimusha 2 Samurais Destiny PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA19610",
+      "titulo": "13 Sentinels Aegis Rim PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA17602",
+      "titulo": "Planet Coaster Console Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.19"
+    },
+    {
+      "title_id": "CUSA00792",
+      "titulo": "The Binding of Isaac Rebirth PS4",
+      "plataforma": "PS4",
+      "versao": "1.16"
+    },
+    {
+      "title_id": "CUSA12047",
+      "titulo": "Sekiro Shadows Die Twice PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA27066",
+      "titulo": "Virtua Fighter 5 Ultimate Showdown PS4",
+      "plataforma": "PS4",
+      "versao": "1.50"
+    },
+    {
+      "title_id": "CUSA00347",
+      "titulo": "Switch Galaxy Ultra PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA08029",
+      "titulo": "Transport Giant PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA03762",
+      "titulo": "Shadow of the Beast PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA05855",
+      "titulo": "Assassins Creed Origins PS4",
+      "plataforma": "PS4",
+      "versao": "1.60"
+    },
+    {
+      "title_id": "CUSA30579",
+      "titulo": "SpongeBob SquarePants The Cosmic Shake PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA12796",
+      "titulo": "TrainerVR PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA12678",
+      "titulo": "Transpose PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA48215",
+      "titulo": "WRATH Aeon of Ruin PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA30917",
+      "titulo": "Luckys Tale VR",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA06711",
+      "titulo": "VR Karts PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA17113",
+      "titulo": "End of Eternity 4K HD Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA28186",
+      "titulo": "Lost Judgment PS4",
+      "plataforma": "PS4",
+      "versao": "1.11"
+    },
+    {
+      "title_id": "CUSA02046",
+      "titulo": "Godzilla PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA28240",
+      "titulo": "MechWarrior 5 Mercenaries PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA35013",
+      "titulo": "Moonscars PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA00938",
+      "titulo": "Homefront The Revolution PS4",
+      "plataforma": "PS4",
+      "versao": "1.12"
+    },
+    {
+      "title_id": "CUSA18824",
+      "titulo": "Pummel Party PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA19152",
+      "titulo": "The Suicide of Rachel Foster PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA42678",
+      "titulo": "Harvest Moon The winds of Anthos PS4",
+      "plataforma": "PS4",
+      "versao": "1.43"
+    },
+    {
+      "title_id": "CUSA00257",
+      "titulo": "RIGS Mechanized Combat League VR PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA34386",
+      "titulo": "God of War Ragnarok PS4",
+      "plataforma": "PS4",
+      "versao": "6.05"
+    },
+    {
+      "title_id": "CUSA32105",
+      "titulo": "Jumanji Wild Adventures PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA00062",
+      "titulo": "Alienation PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA07408",
+      "titulo": "God of War PS4",
+      "plataforma": "PS4",
+      "versao": "1.36"
+    },
+    {
+      "title_id": "CUSA25359",
+      "titulo": "Farming Simulator 22 PS4",
+      "plataforma": "PS4",
+      "versao": "1.27"
+    },
+    {
+      "title_id": "CUSA50766",
+      "titulo": "Atelier Yumia The Alchemist of Memories & The Envisioned Land PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA20035",
+      "titulo": "Gearshifters PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA17885",
+      "titulo": "The Dark Pictures Anthology Little Hope PS4",
+      "plataforma": "PS4",
+      "versao": "1.09"
+    },
+    {
+      "title_id": "CUSA28992",
+      "titulo": "Avatar The Last Airbender Quest for Balance PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA08014",
+      "titulo": "Knack 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA01154",
+      "titulo": "Metal Gear Solid V The Phantom Pain PS4",
+      "plataforma": "PS4",
+      "versao": "1.16"
+    },
+    {
+      "title_id": "CUSA25502",
+      "titulo": "Hot Wheels Unleashed PS4",
+      "plataforma": "PS4",
+      "versao": "1.19"
+    },
+    {
+      "title_id": "CUSA00315",
+      "titulo": "The Swapper PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA02218",
+      "titulo": "Dishonored Definitive Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA13275",
+      "titulo": "Doom Eternal PS4",
+      "plataforma": "PS4",
+      "versao": "1.27"
+    },
+    {
+      "title_id": "CUSA02092",
+      "titulo": "Doom PS4",
+      "plataforma": "PS4",
+      "versao": "1.12"
+    },
+    {
+      "title_id": "CUSA03487",
+      "titulo": "Prison Architect PS4",
+      "plataforma": "PS4",
+      "versao": "1.22"
+    },
+    {
+      "title_id": "CUSA05330",
+      "titulo": "Brawlhalla PS4",
+      "plataforma": "PS4",
+      "versao": "10.50"
+    },
+    {
+      "title_id": "CUSA17197",
+      "titulo": "Granblue Fantasy Versus PS4",
+      "plataforma": "PS4",
+      "versao": "2.85"
+    },
+    {
+      "title_id": "CUSA07478",
+      "titulo": "Berserk and the Band of the Hawk PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA01990",
+      "titulo": "Broken Age PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA09415",
+      "titulo": "Undertale PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA30228",
+      "titulo": "The Mageseeker A League of Legends Story PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA08558",
+      "titulo": "Dead Rising 4 Franks Big Package PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA12979",
+      "titulo": "Darksiders Genesis PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA42502",
+      "titulo": "Shin Megami Tensei V Vengeance Digital Deluxe Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA06014",
+      "titulo": "Tekken 7 Ultimate Edition PS4",
+      "plataforma": "PS4",
+      "versao": "5.10"
+    },
+    {
+      "title_id": "CUSA02629",
+      "titulo": "Disgaea 5 Alliance of Vengeance PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA15467",
+      "titulo": "Mount & Blade 2 Bannerlord PS4",
+      "plataforma": "PS4",
+      "versao": "1.32"
+    },
+    {
+      "title_id": "CUSA24919",
+      "titulo": "Shin Megami Tensei 3 Nocturne HD Remaster PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA30888",
+      "titulo": "Road 96 PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA20100",
+      "titulo": "Project CARS 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.12"
+    },
+    {
+      "title_id": "CUSA15461",
+      "titulo": "CrossCode PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA20030",
+      "titulo": "Naught PS4",
+      "plataforma": "PS4",
+      "versao": "2.01"
+    },
+    {
+      "title_id": "CUSA25466",
+      "titulo": "OlliOlli World PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA10866",
+      "titulo": "Burnout Paradise Remastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA18566",
+      "titulo": "Totally Reliable Delivery Service PS4",
+      "plataforma": "PS4",
+      "versao": "1.09"
+    },
+    {
+      "title_id": "CUSA01623",
+      "titulo": "God of War 3 Remastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA16289",
+      "titulo": "Samurai Jack Battle Through Time PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA16746",
+      "titulo": "It Takes Two PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA18742",
+      "titulo": "Nier Replicant ver.1.22474487139.. PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA12398",
+      "titulo": "The Forest PS4",
+      "plataforma": "PS4",
+      "versao": "1.15"
+    },
+    {
+      "title_id": "CUSA00003",
+      "titulo": "Driveclub PS4",
+      "plataforma": "PS4",
+      "versao": "1.28"
+    },
+    {
+      "title_id": "CUSA02412",
+      "titulo": "Naruto Shippuden Ultimate Ninja Storm 4 PS4",
+      "plataforma": "PS4",
+      "versao": "1.11"
+    },
+    {
+      "title_id": "CUSA29808",
+      "titulo": "Lawn Mowing Simulator PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA17573",
+      "titulo": "Fairy Tail PS4",
+      "plataforma": "PS4",
+      "versao": "1.05"
+    },
+    {
+      "title_id": "CUSA33387",
+      "titulo": "Resident Evil 4 Remake Gold Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.11"
+    },
+    {
+      "title_id": "CUSA18008",
+      "titulo": "Resident Evil Village PS4",
+      "plataforma": "PS4",
+      "versao": "1.13"
+    },
+    {
+      "title_id": "CUSA12889",
+      "titulo": "Kill la Kill The Game IF PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA15363",
+      "titulo": "Yakuza 5 Remastered",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA15326",
+      "titulo": "Yakuza 4 Remastered PS4",
+      "plataforma": "PS4",
+      "versao": "1.02"
+    },
+    {
+      "title_id": "CUSA08798",
+      "titulo": "Darksiders 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.11"
+    },
+    {
+      "title_id": "CUSA10960",
+      "titulo": "Hello Neighbor PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA04868",
+      "titulo": "Sniper Ghost Warrior 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.09"
+    },
+    {
+      "title_id": "CUSA05796",
+      "titulo": "Rime PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA00924",
+      "titulo": "Resident Evil Revelations 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA29533",
+      "titulo": "Five Nights at Freddys Security Breach PS4",
+      "plataforma": "PS4",
+      "versao": "1.16"
+    },
+    {
+      "title_id": "CUSA27159",
+      "titulo": "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles PS4",
+      "plataforma": "PS4",
+      "versao": "1.81"
+    },
+    {
+      "title_id": "CUSA18097",
+      "titulo": "Mafia Definitive Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA35719",
+      "titulo": "Bramble The Mountain King PS4",
+      "plataforma": "PS4",
+      "versao": "1.01"
+    },
+    {
+      "title_id": "CUSA16273",
+      "titulo": "The Survivalists PS4",
+      "plataforma": "PS4",
+      "versao": "1.06"
+    },
+    {
+      "title_id": "CUSA28972",
+      "titulo": "JoJos Bizarre Adventure AllStar Battle R PS4",
+      "plataforma": "PS4",
+      "versao": "2.33"
+    },
+    {
+      "title_id": "CUSA03041",
+      "titulo": "Red Dead Redemption 2 PS4",
+      "plataforma": "PS4",
+      "versao": "1.29"
+    },
+    {
+      "title_id": "CUSA02290",
+      "titulo": "Call of Duty Black Ops 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.33"
+    },
+    {
+      "title_id": "CUSA13020",
+      "titulo": "Road Redemption PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    },
+    {
+      "title_id": "CUSA00190",
+      "titulo": "Killzone Shadow Fall PS4",
+      "plataforma": "PS4",
+      "versao": "1.81"
+    },
+    {
+      "title_id": "CUSA29579",
+      "titulo": "Stranger of Paradise Final Fantasy Origin PS4",
+      "plataforma": "PS4",
+      "versao": "1.32"
+    },
+    {
+      "title_id": "CUSA01846",
+      "titulo": "Ultra Street Fighter 4 PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA34119",
+      "titulo": "Monster Hunter Rise Sunbreak PS4",
+      "plataforma": "PS4",
+      "versao": "16.01"
+    },
+    {
+      "title_id": "CUSA40574",
+      "titulo": "DreamWorks Trolls Remix Rescue PS4",
+      "plataforma": "PS4",
+      "versao": "1.00"
+    },
+    {
+      "title_id": "CUSA18201",
+      "titulo": "Hitman 3 PS4",
+      "plataforma": "PS4",
+      "versao": "1.13"
+    },
+    {
+      "title_id": "CUSA40904",
+      "titulo": "Tintin Reporter Cigars of the Pharaoh PS4",
+      "plataforma": "PS4",
+      "versao": "1.07"
+    },
+    {
+      "title_id": "CUSA36582",
+      "titulo": "Prince of Persia The Lost Crown Complete Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.42"
+    },
+    {
+      "title_id": "CUSA42924",
+      "titulo": "Wildermyth PS4",
+      "plataforma": "PS4",
+      "versao": "1.03"
+    },
+    {
+      "title_id": "CUSA04311",
+      "titulo": "South Park The Fractured But Whole PS4",
+      "plataforma": "PS4",
+      "versao": "1.10"
+    },
+    {
+      "title_id": "CUSA00135",
+      "titulo": "Batman Arkham Knight Premium Edition PS4",
+      "plataforma": "PS4",
+      "versao": "1.18"
+    },
+    {
+      "title_id": "CUSA03803",
+      "titulo": "The Technomancer PS4",
+      "plataforma": "PS4",
+      "versao": "1.04"
+    }
+  ]
 }
