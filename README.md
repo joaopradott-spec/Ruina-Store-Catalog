@@ -56,3 +56,27 @@ O catálogo Games foi reiniciado vazio para inclusão gradual de arquivos após 
 ```
 
 Valores ilustrativos: informe o Title ID, versão, região, tamanho exato em bytes e link público do seu PKG. O campo de autorização registra a declaração do mantenedor após obter permissão. Não é necessário cadastrar nada no console. É possível listar mais de um link do mesmo arquivo. Se houver tamanhos distintos, utilize objetos com `url` e `tamanho` para cada link. Após baixar e validar o PKG, o cliente usa o fluxo normal de instalação.
+
+
+### Formato alternativo em português
+
+Para registros autorizados, a revisão do importador também aceita a estrutura abaixo. `distribution_authorized` é a declaração do responsável pela publicação, após obter a autorização. Os demais campos de prova ou de coleta não são usados na transferência.
+
+```json
+{
+  "itens": [
+    {
+      "titulo": "Meu jogo autorizado",
+      "plataforma": "PS4",
+      "title_id": "TEST00001",
+      "versao": "1.04",
+      "distribution_authorized": true,
+      "links_filekeeper": [
+        "https://filekeeper.net/EXEMPLO123/%5BMeuPort%5D-jogo.pkg"
+      ]
+    }
+  ]
+}
+```
+
+Na revisão do cliente, nomes de arquivo com codificação percentual válida são aceitos. Sem tamanho declarado, o cliente verifica o total indicado pelo servidor antes de baixar o PKG; sem região, ela fica desconhecida. Os valores do exemplo são fictícios. Não misture as listas `items` e `itens` no mesmo arquivo.
