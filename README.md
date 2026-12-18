@@ -80,3 +80,7 @@ Para registros autorizados, a revisão do importador também aceita a estrutura 
 ```
 
 Na revisão do cliente, nomes de arquivo com codificação percentual válida são aceitos. Sem tamanho declarado, o cliente verifica o total indicado pelo servidor antes de baixar o PKG; sem região, ela fica desconhecida. Os valores do exemplo são fictícios. Não misture as listas `items` e `itens` no mesmo arquivo.
+
+## Integracao 1Fichier 01.02
+
+O catalogo Games preserva os 1.279 registros anteriores e acrescenta 5.977 fontes 1Fichier. Atualizacoes e DLCs estao em catalogs/updates.json, habilitado no indice sources.json. Downloads gratuitos respeitam o limite do provedor. A edicao 01.02 e um aplicativo separado (RUIN10001), com fila local e a loja aberta durante a transferencia.

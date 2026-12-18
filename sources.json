@@ -48,6 +48,14 @@
       "path": "catalogs/games.json",
       "enabled": true,
       "distribution_authorized": true
+    },
+    {
+      "id": "1fichier-updates",
+      "label": "Atualizacoes e DLCs - 1Fichier",
+      "category": "updates",
+      "path": "catalogs/updates.json",
+      "enabled": true,
+      "distribution_authorized": true
     }
   ]
 }
