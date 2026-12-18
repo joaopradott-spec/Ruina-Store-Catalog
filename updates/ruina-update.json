@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "title_id": "RUIN00004",
-  "version": "03.18",
-  "url": "https://raw.githubusercontent.com/joaopradott-spec/Ruina-Store-Catalog/main/updates/Ruina-Store-03.18.pkg",
-  "sha256": "546201da20af5f79f2e67c0c42b007a4c563f80e90836981346be8a1891429e7",
-  "size": 30998528
+  "version": "03.19",
+  "url": "https://raw.githubusercontent.com/joaopradott-spec/Ruina-Store-Catalog/main/updates/Ruina-Store-03.19.pkg",
+  "sha256": "c9da9f7a3f1f1178f454e28f95b350be82ffad6a5afa7d6fc6b8885c34843c54",
+  "size": 31064064
 }
